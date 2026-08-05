@@ -11,13 +11,22 @@ config_version=5
 [application]
 
 config/name="Midnight Story Spooky School Edition"
+config/version="1.0"
+run/main_scene="uid://dhrixwv5wwgv5"
 config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/bg_color=Color(0, 0, 0, 1)
 config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*uid://ul6uqejqpx7"
 
 [display]
 
+window/size/viewport_width=1024
+window/size/viewport_height=768
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
+window/stretch/aspect="ignore"
 
 [physics]
 

@@ -1,3 +1,19 @@
 [gd_scene format=3 uid="uid://dhrixwv5wwgv5"]
 
+[ext_resource type="Texture2D" uid="uid://cbeedrwqaohc2" path="res://assets/mockup/i-made-a-background-for-gmod-anyone-care-to-give-me-tips-to-v0-yovue5xtsvob1.webp" id="1_8hv2n"]
+[ext_resource type="Texture2D" uid="uid://dhbwm2dgfw68g" path="res://assets/mockup/skibidi.png" id="1_qacdv"]
+[ext_resource type="PackedScene" uid="uid://dyom15p5gd6jv" path="res://hud.tscn" id="2_mgjjc"]
+
 [node name="Node2D" type="Node2D" unique_id=674997656]
+
+[node name="background" type="Sprite2D" parent="." unique_id=736014210]
+position = Vector2(561, 405.00003)
+scale = Vector2(0.9933333, 0.9933333)
+texture = ExtResource("1_8hv2n")
+
+[node name="Skibidi" type="Sprite2D" parent="." unique_id=1797260749]
+position = Vector2(328, 245)
+scale = Vector2(0.5481928, 0.5481928)
+texture = ExtResource("1_qacdv")
+
+[node name="HUD" parent="." unique_id=2074372473 instance=ExtResource("2_mgjjc")]

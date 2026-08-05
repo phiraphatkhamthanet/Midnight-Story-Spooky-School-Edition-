@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://db0os4562ppxg"]
+
+[ext_resource type="Script" uid="uid://3xa1gwejjffi" path="res://hotbartrigger.gd" id="1_2d4nc"]
+
+[sub_resource type="Theme" id="Theme_xfvfm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_62x41"]
+bg_color = Color(0.20317101, 0.6632058, 0.74879, 1)
+
+[node name="keyitem" type="Panel" unique_id=1278476176]
+custom_minimum_size = Vector2(110, 110)
+theme = SubResource("Theme_xfvfm")
+theme_override_styles/panel = SubResource("StyleBoxFlat_62x41")
+script = ExtResource("1_2d4nc")
+
+[node name="TextureRect" type="TextureButton" parent="." unique_id=1972602991]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 104.0
+offset_bottom = 104.0
+ignore_texture_size = true
