@@ -9,5 +9,5 @@ func _ready() -> void:
 
 
 func _on_pressed() -> void:
-	Global.holdmouse.changeTexture(null,item_name,id)
+	Global.hud.changeTexture(null,item_name,id)
 	pass # Replace with function body.

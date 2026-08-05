@@ -3,6 +3,9 @@
 [ext_resource type="Texture2D" uid="uid://cbeedrwqaohc2" path="res://assets/mockup/i-made-a-background-for-gmod-anyone-care-to-give-me-tips-to-v0-yovue5xtsvob1.webp" id="1_8hv2n"]
 [ext_resource type="Texture2D" uid="uid://dhbwm2dgfw68g" path="res://assets/mockup/skibidi.png" id="1_qacdv"]
 [ext_resource type="PackedScene" uid="uid://dyom15p5gd6jv" path="res://hud.tscn" id="2_mgjjc"]
+[ext_resource type="PackedScene" uid="uid://c4510axdw5281" path="res://obj_trigger.tscn" id="4_276d5"]
+[ext_resource type="Script" uid="uid://blw6ew7dcht6w" path="res://scripts/eventtrigger.gd" id="5_62x41"]
+[ext_resource type="Resource" uid="uid://bpojk07484q4e" path="res://eventTrigger/test.tres" id="6_siefl"]
 
 [node name="Node2D" type="Node2D" unique_id=674997656]
 
@@ -17,3 +20,9 @@ scale = Vector2(0.5481928, 0.5481928)
 texture = ExtResource("1_qacdv")
 
 [node name="HUD" parent="." unique_id=2074372473 instance=ExtResource("2_mgjjc")]
+
+[node name="objTrigger" parent="." unique_id=277816657 instance=ExtResource("4_276d5")]
+offset_right = 387.0
+offset_bottom = 273.0
+needId = 1
+eventSubTitle = Array[ExtResource("5_62x41")]([ExtResource("6_siefl")])

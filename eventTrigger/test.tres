@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="EventTrigger" format=3 uid="uid://bpojk07484q4e"]
+
+[ext_resource type="Script" uid="uid://blw6ew7dcht6w" path="res://scripts/eventtrigger.gd" id="1_0g3yl"]
+
+[resource]
+script = ExtResource("1_0g3yl")
+id = 1
+subtitle = "sdfsdfsf"
+metadata/_custom_type_script = "uid://blw6ew7dcht6w"

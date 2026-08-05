@@ -6,7 +6,7 @@
 bg_color = Color(0.24841827, 0.6807427, 0.8105829, 1)
 
 [node name="choies" type="Button" unique_id=2114921554]
-custom_minimum_size = Vector2(0, 50)
+custom_minimum_size = Vector2(0, 30)
 theme_override_styles/normal = SubResource("StyleBoxFlat_45up8")
 text = "talk"
 script = ExtResource("1_dpr6f")

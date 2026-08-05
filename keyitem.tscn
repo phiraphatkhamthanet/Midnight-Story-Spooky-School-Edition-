@@ -8,15 +8,16 @@
 bg_color = Color(0.20317101, 0.6632058, 0.74879, 1)
 
 [node name="keyitem" type="Panel" unique_id=1278476176]
-custom_minimum_size = Vector2(110, 110)
+custom_minimum_size = Vector2(70, 70)
 theme = SubResource("Theme_xfvfm")
 theme_override_styles/panel = SubResource("StyleBoxFlat_62x41")
 script = ExtResource("1_2d4nc")
 
 [node name="TextureRect" type="TextureButton" parent="." unique_id=1972602991]
 layout_mode = 0
-offset_left = 8.0
-offset_top = 8.0
-offset_right = 104.0
-offset_bottom = 104.0
+offset_left = 5.0
+offset_top = 6.0
+offset_right = 64.0
+offset_bottom = 66.0
 ignore_texture_size = true
+stretch_mode = 0

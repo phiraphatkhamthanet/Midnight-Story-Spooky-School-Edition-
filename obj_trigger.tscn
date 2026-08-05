@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c4510axdw5281"]
+
+[ext_resource type="Script" uid="uid://qwjg0q51tpua" path="res://obj_trigger.gd" id="1_edu5c"]
+
+[node name="objTrigger" type="Button" unique_id=277816657]
+offset_left = 289.0
+offset_top = 120.0
+offset_right = 415.0
+offset_bottom = 275.0
+flat = true
+script = ExtResource("1_edu5c")

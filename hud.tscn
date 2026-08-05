@@ -6,8 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://cnw2t0ib0qqjb" path="res://assets/mockup/Pyroxene.webp" id="2_640wx"]
 [ext_resource type="Texture2D" uid="uid://q7mro7mfm4g5" path="res://assets/mockup/Divine_Fragment.webp" id="3_a2258"]
 [ext_resource type="Texture2D" uid="uid://qoj202eihmj5" path="res://assets/mockup/Gold.webp" id="4_1xsix"]
-[ext_resource type="Texture2D" uid="uid://didvl5ebduxlf" path="res://assets/mockup/images.png" id="4_a2258"]
-[ext_resource type="Script" uid="uid://dy54kepovxh6k" path="res://hold.gd" id="6_1xsix"]
+[ext_resource type="Script" uid="uid://dy54kepovxh6k" path="res://hud.gd" id="6_1xsix"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_276d5"]
 bg_color = Color(0.08078333, 0.08078336, 0.08078327, 1)
@@ -21,27 +20,27 @@ bg_color = Color(0.18359044, 0.18359047, 0.18359038, 1)
 [node name="HUD" type="Control" unique_id=2074372473]
 layout_mode = 3
 anchors_preset = 0
+script = ExtResource("6_1xsix")
 
 [node name="Panel" type="Panel" parent="." unique_id=238942290]
 layout_mode = 0
-offset_top = 472.0
+offset_top = 536.0
 offset_right = 1024.0
 offset_bottom = 768.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_276d5")
 
 [node name="interact" type="Panel" parent="Panel" unique_id=547734067]
 layout_mode = 0
-offset_left = 312.0
+offset_left = 250.0
 offset_top = 32.0
-offset_right = 992.0
-offset_bottom = 264.0
+offset_right = 990.0
+offset_bottom = 203.0
 
 [node name="choies" type="VBoxContainer" parent="Panel/interact" unique_id=1497229360]
 propagate_maximum_size = false
 layout_mode = 1
-offset_left = 8.0
-offset_right = 160.0
-offset_bottom = 240.0
+offset_right = 200.0
+offset_bottom = 164.0
 theme_override_constants/separation = 10
 alignment = 1
 
@@ -64,10 +63,10 @@ item_name = "sdfgsdfsdfsdf"
 [node name="hotbar" type="GridContainer" parent="Panel/interact" unique_id=620166205]
 custom_minimum_size = Vector2(20, 20)
 layout_mode = 0
-offset_left = 200.0
-offset_top = 5.0
-offset_right = 672.0
-offset_bottom = 237.0
+offset_left = 250.0
+offset_top = 8.0
+offset_right = 560.0
+offset_bottom = 161.0
 offset_transform_position = Vector2(10, 10)
 theme_override_constants/h_separation = 10
 theme_override_constants/v_separation = 10
@@ -99,6 +98,7 @@ texture = ExtResource("2_640wx")
 
 [node name="keyitem7" parent="Panel/interact/hotbar" unique_id=1907962460 instance=ExtResource("1_61f8s")]
 layout_mode = 2
+id = 1
 texture = ExtResource("4_1xsix")
 
 [node name="keyitem8" parent="Panel/interact/hotbar" unique_id=1546578692 instance=ExtResource("1_61f8s")]
@@ -108,47 +108,46 @@ texture = ExtResource("3_a2258")
 [node name="dialog" type="Panel" parent="Panel" unique_id=1784276751]
 visible = false
 layout_mode = 0
-offset_left = 312.0
+offset_left = 250.0
 offset_top = 32.0
-offset_right = 992.0
-offset_bottom = 264.0
+offset_right = 980.0
+offset_bottom = 198.0
 
 [node name="choies" type="VBoxContainer" parent="Panel/dialog" unique_id=434534847]
 propagate_maximum_size = false
 layout_mode = 1
-offset_left = 8.0
-offset_right = 640.0
-offset_bottom = 240.0
-theme_override_constants/separation = 10
+offset_right = 715.0
+offset_bottom = 166.0
+theme_override_constants/separation = 8
 alignment = 1
 
 [node name="Button" type="Button" parent="Panel/dialog/choies" unique_id=800749778]
-custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
+theme_override_font_sizes/font_size = 11
 theme_override_styles/normal = SubResource("StyleBoxFlat_45up8")
 text = "   >  talk"
 alignment = 0
 vertical_icon_alignment = 0
 
 [node name="Button2" type="Button" parent="Panel/dialog/choies" unique_id=1435594263]
-custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
+theme_override_font_sizes/font_size = 11
 theme_override_styles/normal = SubResource("StyleBoxFlat_45up8")
 text = "   >  talk"
 alignment = 0
 vertical_icon_alignment = 0
 
 [node name="Button3" type="Button" parent="Panel/dialog/choies" unique_id=264680216]
-custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
+theme_override_font_sizes/font_size = 11
 theme_override_styles/normal = SubResource("StyleBoxFlat_45up8")
 text = "   >  talk"
 alignment = 0
 vertical_icon_alignment = 0
 
 [node name="Button4" type="Button" parent="Panel/dialog/choies" unique_id=238196943]
-custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
+theme_override_font_sizes/font_size = 11
 theme_override_styles/normal = SubResource("StyleBoxFlat_45up8")
 text = "   >  talk"
 alignment = 0
@@ -163,35 +162,27 @@ text = "10x roll"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="save" type="TextureButton" parent="Panel/event" unique_id=952894089]
-layout_mode = 0
-offset_left = 984.0
-offset_right = 1024.0
-offset_bottom = 40.0
-texture_normal = ExtResource("4_a2258")
-ignore_texture_size = true
-stretch_mode = 0
-
 [node name="emotion" type="TextureRect" parent="Panel" unique_id=270268067]
 layout_mode = 0
 offset_left = 40.0
 offset_top = 32.0
-offset_right = 487.0
-offset_bottom = 479.0
+offset_right = 349.6431
+offset_bottom = 341.6431
 scale = Vector2(0.52964205, 0.52964205)
 texture = ExtResource("1_37p78")
+expand_mode = 1
 
 [node name="hold" type="Panel" parent="." unique_id=1883721837]
 layout_mode = 0
-script = ExtResource("6_1xsix")
 
 [node name="icon" type="TextureRect" parent="hold" unique_id=1398602609]
 layout_mode = 0
 offset_left = 8.0
 offset_top = 8.0
-offset_right = 96.0
-offset_bottom = 96.0
+offset_right = 68.0
+offset_bottom = 68.0
 texture = ExtResource("3_a2258")
+expand_mode = 1
 
 [node name="line" type="Label" parent="hold" unique_id=2001282544]
 layout_mode = 0

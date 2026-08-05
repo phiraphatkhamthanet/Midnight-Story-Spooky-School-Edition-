@@ -1,3 +1,5 @@
 extends Node
 
-var holdmouse: Panel
+var hud: Control
+var interact: Panel
+var dialog: Panel
