@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dhrixwv5wwgv5"]
+
+[ext_resource type="Texture2D" uid="uid://cbeedrwqaohc2" path="res://assets/mockup/i-made-a-background-for-gmod-anyone-care-to-give-me-tips-to-v0-yovue5xtsvob1.webp" id="1_ktfh1"]
+[ext_resource type="Texture2D" uid="uid://dhbwm2dgfw68g" path="res://assets/mockup/skibidi.png" id="2_huesv"]
+[ext_resource type="PackedScene" uid="uid://dyom15p5gd6jv" path="res://scenes/hud.tscn" id="3_0v40y"]
+[ext_resource type="PackedScene" uid="uid://c4510axdw5281" path="res://scenes/obj_trigger.tscn" id="4_4cx6m"]
+[ext_resource type="Script" uid="uid://blw6ew7dcht6w" path="res://scripts/eventtrigger.gd" id="5_fw3ae"]
+[ext_resource type="Resource" uid="uid://bpojk07484q4e" path="res://eventTrigger/test.tres" id="6_dmger"]
+[ext_resource type="Script" uid="uid://dmre6bkt4wekt" path="res://scripts/dialog_res.gd" id="7_0v40y"]
+[ext_resource type="Resource" uid="uid://c0wbfx763xhpp" path="res://eventTrigger/dialog_test.tres" id="8_4cx6m"]
+
+[node name="Node2D" type="Node2D" unique_id=674997656]
+
+[node name="background" type="Sprite2D" parent="." unique_id=736014210]
+position = Vector2(561, 405.00003)
+scale = Vector2(0.9933333, 0.9933333)
+texture = ExtResource("1_ktfh1")
+
+[node name="Trigger" type="Node2D" parent="." unique_id=717714282]
+position = Vector2(289, 120)
+
+[node name="Skibidi" type="Sprite2D" parent="Trigger" unique_id=1797260749]
+position = Vector2(39, 125)
+scale = Vector2(0.5481928, 0.5481928)
+texture = ExtResource("2_huesv")
+
+[node name="HUD" parent="." unique_id=2074372473 instance=ExtResource("3_0v40y")]
+
+[node name="objTrigger" parent="." unique_id=277816657 instance=ExtResource("4_4cx6m")]
+offset_right = 387.0
+offset_bottom = 273.0
+needId = 1
+eventSubTitle = Array[ExtResource("5_fw3ae")]([ExtResource("6_dmger")])
+dialog = Array[ExtResource("7_0v40y")]([ExtResource("8_4cx6m")])

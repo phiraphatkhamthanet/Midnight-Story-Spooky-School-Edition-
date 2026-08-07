@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://db0os4562ppxg"]
 
-[ext_resource type="Script" uid="uid://3xa1gwejjffi" path="res://hotbartrigger.gd" id="1_2d4nc"]
+[ext_resource type="Script" uid="uid://3xa1gwejjffi" path="res://scripts/hotbartrigger.gd" id="1_2d4nc"]
 
 [sub_resource type="Theme" id="Theme_xfvfm"]
 
