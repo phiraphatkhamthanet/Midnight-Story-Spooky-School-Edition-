@@ -5,9 +5,10 @@
 [ext_resource type="PackedScene" uid="uid://dyom15p5gd6jv" path="res://scenes/hud.tscn" id="3_0v40y"]
 [ext_resource type="PackedScene" uid="uid://c4510axdw5281" path="res://scenes/obj_trigger.tscn" id="4_4cx6m"]
 [ext_resource type="Script" uid="uid://blw6ew7dcht6w" path="res://scripts/eventtrigger.gd" id="5_fw3ae"]
-[ext_resource type="Resource" uid="uid://bpojk07484q4e" path="res://eventTrigger/test.tres" id="6_dmger"]
+[ext_resource type="Resource" uid="uid://bpojk07484q4e" path="res://data/eventTrigger/test.tres" id="6_dmger"]
 [ext_resource type="Script" uid="uid://dmre6bkt4wekt" path="res://scripts/dialog_res.gd" id="7_0v40y"]
-[ext_resource type="Resource" uid="uid://c0wbfx763xhpp" path="res://eventTrigger/dialog_test.tres" id="8_4cx6m"]
+[ext_resource type="Resource" uid="uid://c0wbfx763xhpp" path="res://data/eventTrigger/dialog_test.tres" id="8_4cx6m"]
+[ext_resource type="Resource" uid="uid://c4y6510v1hn8i" path="res://data/eventTrigger/dialog_test_choices.tres" id="9_4cx6m"]
 
 [node name="Node2D" type="Node2D" unique_id=674997656]
 
@@ -29,6 +30,15 @@ texture = ExtResource("2_huesv")
 [node name="objTrigger" parent="." unique_id=277816657 instance=ExtResource("4_4cx6m")]
 offset_right = 387.0
 offset_bottom = 273.0
+needId = -3
+eventSubTitle = Array[ExtResource("5_fw3ae")]([ExtResource("6_dmger")])
+dialog = Array[ExtResource("7_0v40y")]([ExtResource("8_4cx6m"), ExtResource("9_4cx6m"), ExtResource("9_4cx6m")])
+
+[node name="objTrigger2" parent="." unique_id=1729765896 instance=ExtResource("4_4cx6m")]
+offset_left = 699.0
+offset_top = 93.0
+offset_right = 797.0
+offset_bottom = 246.0
 needId = 1
 eventSubTitle = Array[ExtResource("5_fw3ae")]([ExtResource("6_dmger")])
 dialog = Array[ExtResource("7_0v40y")]([ExtResource("8_4cx6m")])

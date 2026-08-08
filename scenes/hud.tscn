@@ -3,16 +3,13 @@
 [ext_resource type="Texture2D" uid="uid://ws40e8s2m5gi" path="res://assets/mockup/imffages.jpg" id="1_37p78"]
 [ext_resource type="PackedScene" uid="uid://db0os4562ppxg" path="res://scenes/keyitem.tscn" id="1_61f8s"]
 [ext_resource type="PackedScene" uid="uid://dhbom64e302rk" path="res://scenes/choies.tscn" id="1_g10ll"]
-[ext_resource type="Texture2D" uid="uid://cnw2t0ib0qqjb" path="res://assets/mockup/Pyroxene.webp" id="2_640wx"]
 [ext_resource type="Texture2D" uid="uid://q7mro7mfm4g5" path="res://assets/mockup/Divine_Fragment.webp" id="3_a2258"]
-[ext_resource type="Texture2D" uid="uid://qoj202eihmj5" path="res://assets/mockup/Gold.webp" id="4_1xsix"]
+[ext_resource type="Resource" uid="uid://6a55q3oa1jdv" path="res://data/items/diamond.tres" id="4_047uy"]
+[ext_resource type="Resource" uid="uid://cdp71jb30jtpw" path="res://data/items/card.tres" id="5_5pdws"]
 [ext_resource type="Script" uid="uid://dy54kepovxh6k" path="res://scripts/hud.gd" id="6_1xsix"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_276d5"]
 bg_color = Color(0.08078333, 0.08078336, 0.08078327, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_45up8"]
-bg_color = Color(0.24841827, 0.6807427, 0.8105829, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pyhhv"]
 bg_color = Color(0.18359044, 0.18359047, 0.18359038, 1)
@@ -74,36 +71,29 @@ columns = 4
 
 [node name="keyitem" parent="Panel/interact/hotbar" unique_id=1278476176 instance=ExtResource("1_61f8s")]
 layout_mode = 2
-texture = ExtResource("3_a2258")
+item = ExtResource("4_047uy")
 
 [node name="keyitem2" parent="Panel/interact/hotbar" unique_id=1934512803 instance=ExtResource("1_61f8s")]
 layout_mode = 2
-texture = ExtResource("4_1xsix")
 
 [node name="keyitem3" parent="Panel/interact/hotbar" unique_id=74098113 instance=ExtResource("1_61f8s")]
 layout_mode = 2
-texture = ExtResource("2_640wx")
 
 [node name="keyitem4" parent="Panel/interact/hotbar" unique_id=1005960570 instance=ExtResource("1_61f8s")]
 layout_mode = 2
-texture = ExtResource("4_1xsix")
 
 [node name="keyitem5" parent="Panel/interact/hotbar" unique_id=1126777723 instance=ExtResource("1_61f8s")]
 layout_mode = 2
-texture = ExtResource("4_1xsix")
 
 [node name="keyitem6" parent="Panel/interact/hotbar" unique_id=8996594 instance=ExtResource("1_61f8s")]
 layout_mode = 2
-texture = ExtResource("2_640wx")
+item = ExtResource("5_5pdws")
 
 [node name="keyitem7" parent="Panel/interact/hotbar" unique_id=1907962460 instance=ExtResource("1_61f8s")]
 layout_mode = 2
-id = 1
-texture = ExtResource("4_1xsix")
 
 [node name="keyitem8" parent="Panel/interact/hotbar" unique_id=1546578692 instance=ExtResource("1_61f8s")]
 layout_mode = 2
-texture = ExtResource("3_a2258")
 
 [node name="dialog" type="Panel" parent="Panel" unique_id=1784276751]
 visible = false
@@ -119,39 +109,6 @@ layout_mode = 1
 offset_right = 715.0
 offset_bottom = 166.0
 theme_override_constants/separation = 8
-alignment = 1
-
-[node name="Button" type="Button" parent="Panel/dialog/choies" unique_id=800749778]
-layout_mode = 2
-theme_override_font_sizes/font_size = 11
-theme_override_styles/normal = SubResource("StyleBoxFlat_45up8")
-text = "   >  talk"
-alignment = 0
-vertical_icon_alignment = 0
-
-[node name="Button2" type="Button" parent="Panel/dialog/choies" unique_id=1435594263]
-layout_mode = 2
-theme_override_font_sizes/font_size = 11
-theme_override_styles/normal = SubResource("StyleBoxFlat_45up8")
-text = "   >  talk"
-alignment = 0
-vertical_icon_alignment = 0
-
-[node name="Button3" type="Button" parent="Panel/dialog/choies" unique_id=264680216]
-layout_mode = 2
-theme_override_font_sizes/font_size = 11
-theme_override_styles/normal = SubResource("StyleBoxFlat_45up8")
-text = "   >  talk"
-alignment = 0
-vertical_icon_alignment = 0
-
-[node name="Button4" type="Button" parent="Panel/dialog/choies" unique_id=238196943]
-layout_mode = 2
-theme_override_font_sizes/font_size = 11
-theme_override_styles/normal = SubResource("StyleBoxFlat_45up8")
-text = "   >  talk"
-alignment = 0
-vertical_icon_alignment = 0
 
 [node name="event" type="Label" parent="Panel" unique_id=1597309387]
 layout_mode = 0
@@ -192,8 +149,52 @@ offset_right = 120.0
 offset_bottom = 39.0
 text = "diamond"
 
+[node name="gain" type="Panel" parent="." unique_id=1233261322]
+visible = false
+layout_mode = 0
+offset_top = 156.0
+offset_right = 1024.0
+offset_bottom = 343.0
+
+[node name="icon" type="TextureRect" parent="gain" unique_id=331408540]
+layout_mode = 0
+offset_left = 456.0
+offset_top = 20.0
+offset_right = 568.0
+offset_bottom = 132.0
+pivot_offset = Vector2(56, 56)
+texture = ExtResource("3_a2258")
+expand_mode = 1
+
+[node name="title" type="Label" parent="gain" unique_id=642203566]
+layout_mode = 0
+offset_left = 64.0
+offset_top = -60.0
+offset_right = 960.0
+offset_bottom = -15.0
+theme_override_font_sizes/font_size = 32
+text = "asdasdasd"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="subtitle" type="Label" parent="gain" unique_id=254214666]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 148.0
+offset_right = 960.0
+offset_bottom = 176.0
+theme_override_font_sizes/font_size = 20
+text = "asdasdasd"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="latterDisplayTimer" type="Timer" parent="." unique_id=2104178126]
 wait_time = 0.05
 one_shot = true
 
+[node name="cooldownGainItem" type="Timer" parent="." unique_id=1469054883]
+wait_time = 2.0
+one_shot = true
+
 [connection signal="timeout" from="latterDisplayTimer" to="." method="_on_latter_display_timer_timeout"]
+[connection signal="timeout" from="cooldownGainItem" to="." method="_on_cooldown_gain_item_timeout"]

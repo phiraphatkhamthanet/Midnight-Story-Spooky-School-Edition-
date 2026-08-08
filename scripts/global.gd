@@ -1,6 +1,6 @@
 extends Node
 
-enum stateType { NONE, DIALOG }
+enum stateType { NONE, DIALOG, GAIN }
 
 var hud: Control
 var interact: Panel

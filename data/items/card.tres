@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Items" format=3 uid="uid://cdp71jb30jtpw"]
+
+[ext_resource type="Texture2D" uid="uid://qoj202eihmj5" path="res://assets/mockup/Gold.webp" id="1_uktjk"]
+[ext_resource type="Script" uid="uid://biubljqqhlnsx" path="res://scripts/items.gd" id="2_oonfr"]
+
+[resource]
+script = ExtResource("2_oonfr")
+id = -2
+name = "Card"
+icon = ExtResource("1_uktjk")
+metadata/_custom_type_script = "uid://biubljqqhlnsx"

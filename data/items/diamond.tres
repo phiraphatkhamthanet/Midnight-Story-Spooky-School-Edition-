@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Items" format=3 uid="uid://6a55q3oa1jdv"]
+
+[ext_resource type="Script" uid="uid://biubljqqhlnsx" path="res://scripts/items.gd" id="1_v63or"]
+[ext_resource type="Texture2D" uid="uid://cnw2t0ib0qqjb" path="res://assets/mockup/Pyroxene.webp" id="1_vnruw"]
+
+[resource]
+script = ExtResource("1_v63or")
+id = -3
+name = "Diamond"
+icon = ExtResource("1_vnruw")
+metadata/_custom_type_script = "uid://biubljqqhlnsx"

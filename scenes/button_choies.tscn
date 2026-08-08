@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b23wyncmbyis5"]
+
+[ext_resource type="Script" uid="uid://kt10ginimt2w" path="res://scripts/button_choies.gd" id="1_ykr5b"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_45up8"]
+bg_color = Color(0.24841827, 0.6807427, 0.8105829, 1)
+
+[node name="buttonChoies" type="Button" unique_id=473351457]
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxFlat_45up8")
+text = "  >  "
+alignment = 0
+vertical_icon_alignment = 0
+script = ExtResource("1_ykr5b")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]
