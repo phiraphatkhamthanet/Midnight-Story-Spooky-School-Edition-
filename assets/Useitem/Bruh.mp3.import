@@ -3,12 +3,12 @@
 importer="mp3"
 type="AudioStreamMP3"
 uid="uid://bolqlko2052e7"
-path="res://.godot/imported/Bruh.mp3-09b607b970c5cf62b2e9251938dbc589.mp3str"
+path="res://.godot/imported/Bruh.mp3-016381fb5270f9e9917d2c5ff2651f06.mp3str"
 
 [deps]
 
-source_file="res://assets/Useitem/Bruh.mp3"
-dest_files=["res://.godot/imported/Bruh.mp3-09b607b970c5cf62b2e9251938dbc589.mp3str"]
+source_file="res://assets/useitem/Bruh.mp3"
+dest_files=["res://.godot/imported/Bruh.mp3-016381fb5270f9e9917d2c5ff2651f06.mp3str"]
 
 [params]
 

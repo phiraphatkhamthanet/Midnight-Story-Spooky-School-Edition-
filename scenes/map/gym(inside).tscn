@@ -4,15 +4,21 @@
 [ext_resource type="Script" uid="uid://d2evrw1omfyiq" path="res://scenes/map/gym(inside).gd" id="1_62lb8"]
 [ext_resource type="PackedScene" uid="uid://st0tonyvq0q7" path="res://scenes/player.tscn" id="2_qngox"]
 [ext_resource type="PackedScene" uid="uid://dlwl01dysvccq" path="res://scenes/map/exit_trigger.tscn" id="3_qngox"]
-[ext_resource type="PackedScene" uid="uid://yht8oruv75ef" path="res://assets/Useitem/Npc.tscn" id="5_4gbt6"]
-[ext_resource type="PackedScene" uid="uid://d11ora8wmr2dl" path="res://Dialog/DialogueTrigger.tscn" id="6_62lb8"]
+[ext_resource type="PackedScene" uid="uid://yht8oruv75ef" path="res://assets/useitem/npc.tscn" id="5_4gbt6"]
+[ext_resource type="PackedScene" uid="uid://d11ora8wmr2dl" path="res://dialog/dialoguetrigger.tscn" id="6_62lb8"]
 [ext_resource type="PackedScene" uid="uid://bc3tmocxalla1" path="res://scenes/ui/hud.tscn" id="6_wvnjx"]
-[ext_resource type="PackedScene" uid="uid://boysdcfxu2fd2" path="res://Dialog/HorrorDialogue.tscn" id="7_a8ip6"]
+[ext_resource type="PackedScene" uid="uid://boysdcfxu2fd2" path="res://dialog/horrorDialogue.tscn" id="7_a8ip6"]
+[ext_resource type="Shader" uid="uid://0t2rng13wih6" path="res://shader/fadesence.gdshader" id="9_a8ip6"]
 
 [sub_resource type="NavigationPolygon" id="NavigationPolygon_g4f40"]
 vertices = PackedVector2Array(1011.7422, 358.34375, 1008.1719, 463.7578, 600.77344, 758, 12.1484375, 758, 14.921875, 567.5078, 556.5078, 220.89063)
 polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4, 5)])
 outlines = Array[PackedVector2Array]([PackedVector2Array(1018, 469, 604, 768, 2, 768, 5, 562, 555, 210, 1022, 351)])
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4hjr5"]
+shader = ExtResource("9_a8ip6")
+shader_parameter/fade = 4
+shader_parameter/tiling = 110
 
 [node name="Gym(inside)" type="Node2D" unique_id=928165268]
 script = ExtResource("1_62lb8")
@@ -71,3 +77,12 @@ speaker = "Arm"
 dialogue_text = "In... In, right?
 It's you.
 Faster, go help our friends in the Thai music room first!"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2079079279]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1431149507]
+material = SubResource("ShaderMaterial_4hjr5")
+offset_right = 1024.0
+offset_bottom = 768.0
+color = Color(0, 0, 0, 1)

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://yht8oruv75ef"]
 
-[ext_resource type="Texture2D" uid="uid://lyk6p5q248cf" path="res://assets/Useitem/68f72ea7-ce74-4849-9185-232bb1b5f62b.png" id="1_e6w4t"]
+[ext_resource type="Texture2D" uid="uid://lyk6p5q248cf" path="res://assets/useitem/68f72ea7-ce74-4849-9185-232bb1b5f62b.png" id="1_e6w4t"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p7v1g"]
 atlas = ExtResource("1_e6w4t")
@@ -43,6 +43,8 @@ radius = 50.0
 height = 326.0
 
 [node name="Npc" type="CharacterBody2D" unique_id=555346565]
+modulate = Color(0.5441214, 0.5441214, 0.67754686, 1)
+texture_filter = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1560788293]
 position = Vector2(26, 32)

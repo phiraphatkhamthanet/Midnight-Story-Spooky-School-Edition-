@@ -1,6 +1,6 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene format=3]
 
-[ext_resource type="Script" path="res://events/EventTrigger.gd" id="1_event"]
+[ext_resource type="Script" uid="uid://03nn5s4dyquu" path="res://events/eventtrigger.gd" id="1_event"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_event"]
 size = Vector2(64, 64)

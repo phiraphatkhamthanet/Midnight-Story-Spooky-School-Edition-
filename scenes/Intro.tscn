@@ -2,11 +2,21 @@
 
 [ext_resource type="Texture2D" uid="uid://dqbrveiqnjull" path="res://assets/main_rework_on_rework.png" id="1_45dpb"]
 [ext_resource type="Script" uid="uid://cg1m30spbyhwi" path="res://scenes/intro.gd" id="1_hc7eg"]
+[ext_resource type="FontFile" uid="uid://b0qsfstep2t1r" path="res://fonts/SOV_MuekMod_Bold.ttf" id="3_4bx60"]
+[ext_resource type="Shader" uid="uid://0t2rng13wih6" path="res://shader/fadesence.gdshader" id="4_i2l1n"]
+[ext_resource type="PackedScene" uid="uid://cqu6w2vig1mwk" path="res://scenes/button_note.tscn" id="4_wfs7u"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wfs7u"]
+shader = ExtResource("4_i2l1n")
+shader_parameter/fade = 4
+shader_parameter/tiling = 110
 
 [node name="Intro" type="Node2D" unique_id=1329753891]
 script = ExtResource("1_hc7eg")
 
 [node name="MainReworkOnRework" type="Sprite2D" parent="." unique_id=16479613]
+modulate = Color(0.110147424, 0.110147424, 0.110147424, 1)
+texture_filter = 1
 position = Vector2(517.3334, 392.50003)
 scale = Vector2(2.6833334, 2.6833334)
 texture = ExtResource("1_45dpb")
@@ -24,6 +34,7 @@ offset_left = 62.0
 offset_top = 61.0
 offset_right = 949.0
 offset_bottom = 169.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 24
 text = "Three days ago,
 
@@ -36,6 +47,7 @@ offset_left = 70.0
 offset_top = 201.0
 offset_right = 957.0
 offset_bottom = 309.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 24
 text = "They planned to return within one night.
 But one person couldn't go..."
@@ -47,6 +59,7 @@ offset_left = 70.0
 offset_top = 301.0
 offset_right = 957.0
 offset_bottom = 409.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 24
 text = "\"Inn.\""
 
@@ -57,6 +70,7 @@ offset_left = 70.0
 offset_top = 362.0
 offset_right = 957.0
 offset_bottom = 470.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 24
 text = "He had an errand and declined to go with his friends."
 
@@ -67,6 +81,7 @@ offset_left = 70.0
 offset_top = 435.0
 offset_right = 957.0
 offset_bottom = 543.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 24
 text = "Before his friends left, Inn received a final message from the group:"
 
@@ -77,6 +92,7 @@ offset_left = 70.0
 offset_top = 507.0
 offset_right = 957.0
 offset_bottom = 615.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 24
 text = "“See you at the abandoned school tonight.”"
 
@@ -94,6 +110,7 @@ offset_left = 62.0
 offset_top = 61.0
 offset_right = 949.0
 offset_bottom = 169.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 24
 text = "Inn didn't think much of it.
 
@@ -106,6 +123,7 @@ offset_left = 70.0
 offset_top = 201.0
 offset_right = 957.0
 offset_bottom = 309.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 24
 text = "One day."
 
@@ -116,6 +134,7 @@ offset_left = 72.0
 offset_top = 285.0
 offset_right = 959.0
 offset_bottom = 393.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 24
 text = "Two days.."
 
@@ -126,6 +145,7 @@ offset_left = 70.0
 offset_top = 362.0
 offset_right = 957.0
 offset_bottom = 470.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 24
 text = "Three days.	.."
 
@@ -136,6 +156,7 @@ offset_left = 70.0
 offset_top = 435.0
 offset_right = 957.0
 offset_bottom = 543.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 24
 text = "His friend still hadn't returned."
 
@@ -146,6 +167,7 @@ offset_left = 70.0
 offset_top = 507.0
 offset_right = 957.0
 offset_bottom = 615.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 24
 text = "No one answered his calls.
 
@@ -166,6 +188,7 @@ offset_left = -54.0
 offset_top = 119.0
 offset_right = 1083.0
 offset_bottom = 636.0
+theme_override_fonts/font = ExtResource("3_4bx60")
 theme_override_font_sizes/font_size = 27
 text = " *CONTENT WARNING*
 
@@ -182,6 +205,11 @@ please stop playing and take a break.
 "
 horizontal_alignment = 1
 
+[node name="ButtonNote" parent="." unique_id=1193928389 instance=ExtResource("4_wfs7u")]
+modulate = Color(0.2607965, 0.27025002, 0.2986107, 1)
+position = Vector2(897, 691)
+scale = Vector2(1.1555094, 0.94999915)
+
 [node name="Next" type="Button" parent="." unique_id=1553933106]
 offset_left = 845.0
 offset_top = 659.0
@@ -189,7 +217,10 @@ offset_right = 948.0
 offset_bottom = 717.0
 theme_override_colors/font_color = Color(1, 0.23921284, 0.4053915, 1)
 theme_override_colors/font_hover_color = Color(0.68029916, 0.31505767, 0.36340535, 1)
+theme_override_fonts/font = ExtResource("3_4bx60")
+theme_override_font_sizes/font_size = 30
 text = "Next"
+flat = true
 
 [node name="Start" type="Button" parent="." unique_id=1951587150]
 visible = false
@@ -200,6 +231,16 @@ offset_bottom = 717.0
 theme_override_colors/font_color = Color(0.18665132, 0.69270194, 0, 1)
 theme_override_colors/font_hover_color = Color(0.34418216, 0.49822104, 0.24254882, 1)
 text = "Start"
+flat = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=776515145]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=686689165]
+material = SubResource("ShaderMaterial_wfs7u")
+offset_right = 1024.0
+offset_bottom = 768.0
+color = Color(0, 0, 0, 1)
 
 [connection signal="pressed" from="Next" to="." method="_on_next_pressed"]
 [connection signal="pressed" from="Start" to="." method="_on_start_pressed"]

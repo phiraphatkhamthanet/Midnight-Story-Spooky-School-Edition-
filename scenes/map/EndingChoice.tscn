@@ -1,21 +1,47 @@
 [gd_scene format=3 uid="uid://n4hj7qnyfnpg"]
 
-[ext_resource type="Script" uid="uid://cyr2bwi5divkj" path="res://EndingChoice.gd" id="1_choice"]
+[ext_resource type="Script" uid="uid://cyr2bwi5divkj" path="res://endingChoice.gd" id="1_choice"]
 [ext_resource type="Texture2D" uid="uid://btqqvsrujfeg2" path="res://assets/map.png" id="2_lv7t6"]
+[ext_resource type="FontFile" uid="uid://b0qsfstep2t1r" path="res://fonts/SOV_MuekMod_Bold.ttf" id="3_8t7hd"]
+[ext_resource type="PackedScene" uid="uid://cqu6w2vig1mwk" path="res://scenes/button_note.tscn" id="3_it16y"]
+[ext_resource type="Shader" uid="uid://0t2rng13wih6" path="res://shader/fadesence.gdshader" id="4_0xdyx"]
+[ext_resource type="Texture2D" uid="uid://dyuk4l4vxg545" path="res://assets/button_note4.png" id="4_dsqvn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ehh7y"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_b7maf"]
+shader = ExtResource("4_0xdyx")
+shader_parameter/fade = 4
+shader_parameter/tiling = 110
 
 [node name="EndingChoice" type="CanvasLayer" unique_id=224374363]
 script = ExtResource("1_choice")
 
 [node name="Map" type="Sprite2D" parent="." unique_id=1245845526]
-position = Vector2(509.00003, 385)
-scale = Vector2(2.5892427, 2.589243)
+modulate = Color(0.34384766, 0.34384766, 0.34384766, 1)
+texture_filter = 1
+position = Vector2(509.00012, 385.00003)
+scale = Vector2(2.58, 2.5800004)
 texture = ExtResource("2_lv7t6")
+
+[node name="ButtonNote3" parent="." unique_id=1193928389 instance=ExtResource("3_it16y")]
+modulate = Color(0.32439017, 0.3368941, 0.37023795, 1)
+position = Vector2(510.00003, 420.99997)
+scale = Vector2(2.417449, 1.9874998)
+texture = ExtResource("4_dsqvn")
+
+[node name="ButtonNote" parent="." unique_id=1832872981 instance=ExtResource("3_it16y")]
+position = Vector2(392, 463)
+
+[node name="ButtonNote2" parent="." unique_id=17266571 instance=ExtResource("3_it16y")]
+position = Vector2(652, 463)
 
 [node name="Panel" type="Panel" parent="." unique_id=170599105]
 offset_left = 243.0
 offset_top = 273.0
 offset_right = 803.0
 offset_bottom = 553.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_ehh7y")
 
 [node name="QuestionLabel" type="Label" parent="Panel" unique_id=957546887]
 layout_mode = 0
@@ -23,7 +49,8 @@ offset_left = 40.0
 offset_top = 35.0
 offset_right = 520.0
 offset_bottom = 100.0
-theme_override_font_sizes/font_size = 28
+theme_override_fonts/font = ExtResource("3_8t7hd")
+theme_override_font_sizes/font_size = 40
 text = "What is your decision?"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -34,8 +61,10 @@ offset_left = 55.0
 offset_top = 155.0
 offset_right = 250.0
 offset_bottom = 220.0
-theme_override_font_sizes/font_size = 22
+theme_override_fonts/font = ExtResource("3_8t7hd")
+theme_override_font_sizes/font_size = 40
 text = "Stay.."
+flat = true
 
 [node name="EscapeButton" type="Button" parent="Panel" unique_id=371366282]
 layout_mode = 0
@@ -43,5 +72,15 @@ offset_left = 310.0
 offset_top = 155.0
 offset_right = 505.0
 offset_bottom = 220.0
-theme_override_font_sizes/font_size = 22
+theme_override_fonts/font = ExtResource("3_8t7hd")
+theme_override_font_sizes/font_size = 40
 text = "Escape"
+flat = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=447482122]
+visible = false
+material = SubResource("ShaderMaterial_b7maf")
+offset_top = -3.0517578e-05
+offset_right = 1024.0
+offset_bottom = 768.0
+color = Color(0, 0, 0, 1)

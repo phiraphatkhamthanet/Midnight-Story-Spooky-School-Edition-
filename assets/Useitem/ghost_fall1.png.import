@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bbl2yp5gx0ss6"
-path="res://.godot/imported/ghost_fall1.png-b1ccb0cd9b8301e6afd2e313d369ed7b.ctex"
+path="res://.godot/imported/ghost_fall1.png-c9c273394de1633110d030d292b1f573.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Useitem/ghost_fall1.png"
-dest_files=["res://.godot/imported/ghost_fall1.png-b1ccb0cd9b8301e6afd2e313d369ed7b.ctex"]
+source_file="res://assets/useitem/ghost_fall1.png"
+dest_files=["res://.godot/imported/ghost_fall1.png-c9c273394de1633110d030d292b1f573.ctex"]
 
 [params]
 

@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://boysdcfxu2fd2"]
 
-[ext_resource type="Script" uid="uid://cd0xc63dhrh0c" path="res://Dialog/dialogue_box.gd" id="1_3g0cg"]
+[ext_resource type="Script" uid="uid://cd0xc63dhrh0c" path="res://dialog/dialogue_box.gd" id="1_3g0cg"]
+[ext_resource type="Texture2D" uid="uid://euhw31qtudu0" path="res://assets/button_note3.png" id="3_3u0i8"]
+[ext_resource type="FontFile" uid="uid://b0qsfstep2t1r" path="res://fonts/SOV_MuekMod_Bold.ttf" id="3_aedoi"]
 
 [sub_resource type="StyleBoxFlat" id="PanelStyle"]
 bg_color = Color(0.012, 0.008, 0.014, 0.97)
@@ -8,25 +10,13 @@ border_width_left = 2
 border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
-border_color = Color(0.36, 0.015, 0.045, 0.95)
+border_color = Color(0, 0, 0, 1)
 corner_radius_top_left = 10
 corner_radius_top_right = 10
 corner_radius_bottom_right = 10
 corner_radius_bottom_left = 10
 shadow_color = Color(0, 0, 0, 0.9)
 shadow_size = 20
-
-[sub_resource type="StyleBoxFlat" id="SpeakerStyle"]
-bg_color = Color(0.055, 0.008, 0.018, 0.98)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-border_color = Color(0.55, 0.025, 0.06, 0.9)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
 
 [node name="HorrorDialogueUI" type="CanvasLayer" unique_id=577547350]
 layer = 100
@@ -41,23 +31,35 @@ scale = Vector2(0.840017, 0.9170083)
 mouse_filter = 2
 theme_override_styles/panel = SubResource("PanelStyle")
 
+[node name="TextureRect" type="TextureRect" parent="DialoguePanel" unique_id=103155983]
+modulate = Color(0.57430285, 0.57430285, 0.57430285, 1)
+layout_mode = 0
+offset_left = 896.4104
+offset_top = -41.43911
+offset_right = 1146.4104
+offset_bottom = 38.56089
+rotation = 0.2635447
+texture = ExtResource("3_3u0i8")
+
 [node name="Speaker" type="Label" parent="DialoguePanel" unique_id=727336360]
 layout_mode = 0
-offset_left = 820.0
-offset_top = 15.0
-offset_right = 1082.0
-offset_bottom = 55.0
-theme_override_colors/font_color = Color(0.95, 0.72, 0.76, 1)
-theme_override_colors/font_shadow_color = Color(0.35, 0, 0.02, 1)
+offset_left = 888.0773
+offset_top = -34.89609
+offset_right = 1150.0774
+offset_bottom = 21.103909
+rotation = 0.2635447
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.22022337, 6.7232645e-07, 0.007804203, 1)
 theme_override_constants/shadow_offset_x = 2
 theme_override_constants/shadow_offset_y = 2
-theme_override_font_sizes/font_size = 22
-theme_override_styles/normal = SubResource("SpeakerStyle")
+theme_override_fonts/font = ExtResource("3_aedoi")
+theme_override_font_sizes/font_size = 40
 text = "???"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Text" type="Label" parent="DialoguePanel" unique_id=92305326]
+texture_filter = 1
 layout_mode = 0
 offset_left = 14.0
 offset_top = 61.0
@@ -67,7 +69,8 @@ theme_override_colors/font_color = Color(0.9, 0.9, 0.88, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_constants/shadow_offset_x = 2
 theme_override_constants/shadow_offset_y = 2
-theme_override_font_sizes/font_size = 25
+theme_override_fonts/font = ExtResource("3_aedoi")
+theme_override_font_sizes/font_size = 40
 text = "บางอย่างกำลังมองคุณอยู่..."
 horizontal_alignment = 1
 vertical_alignment = 1

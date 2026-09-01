@@ -10,14 +10,20 @@
 [ext_resource type="PackedScene" uid="uid://dlcg4pe1by2de" path="res://scenes/item_pickup.tscn" id="7_qgcbj"]
 [ext_resource type="Resource" uid="uid://bktwbiobjuuac" path="res://scenes/item/ladder.tres" id="8_acwgj"]
 [ext_resource type="Resource" uid="uid://dlkb0a1wxf05h" path="res://scenes/item/redline.tres" id="9_acwgj"]
-[ext_resource type="PackedScene" uid="uid://boysdcfxu2fd2" path="res://Dialog/HorrorDialogue.tscn" id="10_7k70y"]
-[ext_resource type="PackedScene" uid="uid://h2fg06bbvpa3" path="res://assets/Useitem/skibidi.tscn" id="12_4fcsj"]
-[ext_resource type="AudioStream" uid="uid://b6lkjytvrv85r" path="res://assets/Useitem/skibidi-toilet.mp3" id="13_v4abp"]
+[ext_resource type="PackedScene" uid="uid://boysdcfxu2fd2" path="res://dialog/horrorDialogue.tscn" id="10_7k70y"]
+[ext_resource type="PackedScene" uid="uid://h2fg06bbvpa3" path="res://assets/useitem/skibidi.tscn" id="12_4fcsj"]
+[ext_resource type="AudioStream" uid="uid://b6lkjytvrv85r" path="res://assets/useitem/skibidi-toilet.mp3" id="13_v4abp"]
+[ext_resource type="Shader" uid="uid://0t2rng13wih6" path="res://shader/fadesence.gdshader" id="14_4fcsj"]
 
 [sub_resource type="NavigationPolygon" id="NavigationPolygon_svye3"]
 vertices = PackedVector2Array(326.92188, 603.72656, 296.5625, 578.53125, 383.47656, 582.97656, 383.47656, 582.9922, 735.9922, 547.21875, 818.3125, 548.89844, 962.47656, 718.14844, 759.8672, 719.6328, 741.02344, 601.59375, 147.40625, 555.21094, 27.65625, 549.09375, 66.74219, 506.2578, 189.71875, 517.1094, 187.59375, 538.6875, 395.0703, 722.27344, 293.8828, 704.7031, 299.04688, 651.28125, 149.10156, 275.84375, 220.60938, 274.25)
 polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 7, 8), PackedInt32Array(9, 10, 11, 12, 13), PackedInt32Array(0, 3, 8, 7, 14, 15, 16), PackedInt32Array(16, 15, 9, 13), PackedInt32Array(17, 18, 12, 11)])
 outlines = Array[PackedVector2Array]([PackedVector2Array(142, 266, 232, 264, 199.66016, 518.22736, 198, 535, 297, 635, 314, 606, 267, 567, 384, 573, 730, 591, 725, 537, 823, 539, 984, 728, 759.93665, 729.626, 394.26416, 732.27966, 289, 714, 143, 565, 6, 558, 58, 501)])
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_v4abp"]
+shader = ExtResource("14_4fcsj")
+shader_parameter/fade = 4
+shader_parameter/tiling = 110
 
 [node name="Restroom" type="Node2D" unique_id=8976043]
 y_sort_enabled = true
@@ -97,3 +103,12 @@ normal_dialogue_text = "There is something stuck inside the toilet."
 
 [node name="SkibidiToilet" type="AudioStreamPlayer" parent="." unique_id=1374008225]
 stream = ExtResource("13_v4abp")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=515544587]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1222323675]
+material = SubResource("ShaderMaterial_v4abp")
+offset_right = 1024.0
+offset_bottom = 768.0
+color = Color(0, 0, 0, 1)

@@ -2,6 +2,9 @@
 
 [ext_resource type="Script" uid="uid://b5kfhrhbtk60v" path="res://scripts/hud.gd" id="1"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kscix"]
+bg_color = Color(0, 0, 0, 0.07450981)
+
 [node name="HUD" type="CanvasLayer" unique_id=1311837888]
 script = ExtResource("1")
 
@@ -16,6 +19,7 @@ offset_right = 2.0
 offset_bottom = -692.0
 grow_horizontal = 2
 grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_kscix")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="InventoryBar" unique_id=1460260087]
 layout_mode = 0

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cqu6w2vig1mwk"]
+
+[ext_resource type="Texture2D" uid="uid://blwhkv8xvdpt2" path="res://assets/button_note2.png" id="1_5vmit"]
+[ext_resource type="Script" uid="uid://biulso8lngceq" path="res://scenes/button_note.gd" id="2_bnfa6"]
+
+[node name="ButtonNote" type="Sprite2D" unique_id=1193928389]
+modulate = Color(0.5985808, 0.62036455, 0.67754686, 1)
+texture_filter = 1
+scale = Vector2(1.49, 1.2249998)
+texture = ExtResource("1_5vmit")
+script = ExtResource("2_bnfa6")

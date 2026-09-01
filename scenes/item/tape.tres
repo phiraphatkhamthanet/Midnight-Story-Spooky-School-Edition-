@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cens1j5gwrbj6"]
 
-[ext_resource type="Texture2D" uid="uid://mmg53je4l4ma" path="res://assets/Useitem/tape.png" id="1_fe5b7"]
+[ext_resource type="Texture2D" uid="uid://mmg53je4l4ma" path="res://assets/useitem/tape.png" id="1_fe5b7"]
 [ext_resource type="Script" uid="uid://cbrridkofuohy" path="res://scripts/item_data.gd" id="1_pwrcj"]
 
 [resource]

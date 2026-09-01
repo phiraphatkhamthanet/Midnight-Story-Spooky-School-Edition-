@@ -22,30 +22,40 @@
 [ext_resource type="AudioStream" uid="uid://vgnvwjettcky" path="res://sound/17.ogg" id="19_gdpiy"]
 [ext_resource type="AudioStream" uid="uid://fxba7ndtvgd1" path="res://sound/18.ogg" id="20_w4jrg"]
 [ext_resource type="Script" uid="uid://nte8o4wuhyiq" path="res://scripts/camera_shake.gd" id="21_ol4ol"]
-[ext_resource type="Texture2D" uid="uid://bgj2abjd2i0h2" path="res://assets/Useitem/red_thread_line1.png" id="22_ni87p"]
-[ext_resource type="Texture2D" uid="uid://cffwr0m5g80pi" path="res://assets/Useitem/red_thread_line2.png" id="23_j7ksw"]
-[ext_resource type="Texture2D" uid="uid://bidwon6ixvlyh" path="res://assets/Useitem/red_thread_line3.png" id="24_dtltw"]
-[ext_resource type="Texture2D" uid="uid://qlxs2rphdhei" path="res://assets/Useitem/red_thread_line4.png" id="25_yi28t"]
+[ext_resource type="Texture2D" uid="uid://bgj2abjd2i0h2" path="res://assets/useitem/red_thread_line1.png" id="22_ni87p"]
+[ext_resource type="FontFile" uid="uid://cthpi61clupcu" path="res://fonts/KC Nightmare.ttf" id="22_yphuv"]
+[ext_resource type="Texture2D" uid="uid://cffwr0m5g80pi" path="res://assets/useitem/red_thread_line2.png" id="23_j7ksw"]
+[ext_resource type="Texture2D" uid="uid://bidwon6ixvlyh" path="res://assets/useitem/red_thread_line3.png" id="24_dtltw"]
+[ext_resource type="Texture2D" uid="uid://c5yni2jve72ov" path="res://assets/ghost_mirror5.png" id="24_tpoa7"]
+[ext_resource type="Texture2D" uid="uid://qlxs2rphdhei" path="res://assets/useitem/red_thread_line4.png" id="25_yi28t"]
 [ext_resource type="AudioStream" uid="uid://bbjfo35fvgd3c" path="res://assets/freesound_community-cryo_outage-94622.mp3" id="26_mte0i"]
-[ext_resource type="Texture2D" uid="uid://dh04hfrblkkeb" path="res://assets/Useitem/261420-200.png" id="27_dtltw"]
+[ext_resource type="Texture2D" uid="uid://dh04hfrblkkeb" path="res://assets/useitem/261420-200.png" id="27_dtltw"]
 [ext_resource type="Script" uid="uid://ceke1e1sb5q1u" path="res://scenes/map/exit_triggergym.gd" id="27_yi28t"]
 [ext_resource type="AudioStream" uid="uid://5tldfeotlgag" path="res://assets/u_6dbry9y6qd-10-ghost-screaming-383166.mp3" id="29_yi28t"]
-[ext_resource type="PackedScene" uid="uid://dfmarrt4go8a6" path="res://assets/jump_Nangrum.tscn" id="30_mte0i"]
+[ext_resource type="PackedScene" uid="uid://dfmarrt4go8a6" path="res://assets/jump_nangrum.tscn" id="30_mte0i"]
 [ext_resource type="AudioStream" uid="uid://bbdxp3wm1bg7a" path="res://assets/crowd_small_chil_ec049202_9klCwI6.mp3" id="31_6ocqy"]
-[ext_resource type="PackedScene" uid="uid://kx8xe5cl66px" path="res://assets/Useitem/Play_Easy.tscn" id="32_unyhi"]
+[ext_resource type="PackedScene" uid="uid://kx8xe5cl66px" path="res://assets/useitem/play_easy.tscn" id="32_unyhi"]
+[ext_resource type="Shader" uid="uid://0t2rng13wih6" path="res://shader/fadesence.gdshader" id="34_38roo"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
 radius = 55.027267
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yphuv"]
+shader = ExtResource("34_38roo")
+shader_parameter/fade = 4
+shader_parameter/tiling = 110
 
 [node name="Node2D" type="Node2D" unique_id=533687200]
 script = ExtResource("1_mbx1n")
 
 [node name="PlayMusic2" type="Sprite2D" parent="." unique_id=1361146487]
+texture_filter = 1
 position = Vector2(499.64557, 374.26508)
 scale = Vector2(3.0614123, 2.9210713)
 texture = ExtResource("2_gr6qg")
 
 [node name="PlayMusic" type="Sprite2D" parent="." unique_id=1533551018]
+texture_filter = 1
 position = Vector2(499.64557, 374.26508)
 scale = Vector2(2.6382277, 2.6417673)
 texture = ExtResource("2_gr6qg")
@@ -76,8 +86,9 @@ scale = Vector2(1.7133435, 0.8727683)
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button" unique_id=97554717]
 position = Vector2(-52, -323)
 stream = ExtResource("3_e1jhc")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button2" type="Button" parent="Control" unique_id=671323175]
 modulate = Color(1, 1, 1, 0)
@@ -91,8 +102,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button2" unique_id=1225659598]
 stream = ExtResource("4_pkeqc")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button3" type="Button" parent="Control" unique_id=1591466127]
 modulate = Color(1, 1, 1, 0)
@@ -107,8 +119,9 @@ scale = Vector2(1.7133435, 0.8727683)
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button3" unique_id=50929746]
 position = Vector2(-168, -323)
 stream = ExtResource("5_e3e32")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button4" type="Button" parent="Control" unique_id=1262922611]
 modulate = Color(1, 1, 1, 0)
@@ -122,8 +135,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button4" unique_id=1399646819]
 stream = ExtResource("6_ni87p")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button5" type="Button" parent="Control" unique_id=106566399]
 modulate = Color(1, 1, 1, 0)
@@ -137,8 +151,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button5" unique_id=698326316]
 stream = ExtResource("7_j7ksw")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button6" type="Button" parent="Control" unique_id=73352617]
 modulate = Color(1, 1, 1, 0)
@@ -152,8 +167,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button6" unique_id=304715095]
 stream = ExtResource("8_dtltw")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button7" type="Button" parent="Control" unique_id=459977495]
 modulate = Color(1, 1, 1, 0)
@@ -167,8 +183,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button7" unique_id=38201063]
 stream = ExtResource("9_yi28t")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button8" type="Button" parent="Control" unique_id=574874909]
 modulate = Color(1, 1, 1, 0)
@@ -182,8 +199,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button8" unique_id=760678781]
 stream = ExtResource("10_mte0i")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button9" type="Button" parent="Control" unique_id=1503659645]
 modulate = Color(1, 1, 1, 0)
@@ -196,8 +214,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button9" unique_id=826998287]
 stream = ExtResource("11_6ocqy")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button10" type="Button" parent="Control" unique_id=122182973]
 modulate = Color(1, 1, 1, 0)
@@ -211,8 +230,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button10" unique_id=158429298]
 stream = ExtResource("12_unyhi")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button11" type="Button" parent="Control" unique_id=1862964573]
 modulate = Color(1, 1, 1, 0)
@@ -226,8 +246,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button11" unique_id=61188449]
 stream = ExtResource("13_w3lay")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button12" type="Button" parent="Control" unique_id=892627070]
 modulate = Color(1, 1, 1, 0)
@@ -241,8 +262,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button12" unique_id=94968328]
 stream = ExtResource("14_ciuuq")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button13" type="Button" parent="Control" unique_id=24526429]
 modulate = Color(1, 1, 1, 0)
@@ -256,8 +278,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button13" unique_id=1731780738]
 stream = ExtResource("15_2wnph")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button14" type="Button" parent="Control" unique_id=1045351990]
 modulate = Color(1, 1, 1, 0)
@@ -271,8 +294,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button14" unique_id=857137333]
 stream = ExtResource("16_v2wqs")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button15" type="Button" parent="Control" unique_id=1176575397]
 modulate = Color(1, 1, 1, 0)
@@ -286,8 +310,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button15" unique_id=156074507]
 stream = ExtResource("17_ltobd")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button16" type="Button" parent="Control" unique_id=267535500]
 modulate = Color(1, 1, 1, 0)
@@ -301,7 +326,7 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button16" unique_id=1039064137]
 stream = ExtResource("18_5wyw7")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
 
 [node name="Button17" type="Button" parent="Control" unique_id=821742110]
@@ -316,8 +341,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button17" unique_id=2094200888]
 stream = ExtResource("19_gdpiy")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Button18" type="Button" parent="Control" unique_id=1363821699]
 modulate = Color(1, 1, 1, 0)
@@ -331,8 +357,9 @@ scale = Vector2(1.7133435, 0.8727683)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button18" unique_id=1067851995]
 stream = ExtResource("20_w4jrg")
-volume_db = 24.0
+volume_db = 10.0
 max_polyphony = 8
+bus = &"reverb"
 
 [node name="Control2" type="Control" parent="." unique_id=1952369850]
 layout_mode = 3
@@ -344,147 +371,201 @@ offset_bottom = 426.76505
 scale = Vector2(1.2046702, 1.2062864)
 
 [node name="Label" type="Label" parent="Control2" unique_id=1172623702]
+texture_filter = 1
 layout_mode = 0
-offset_left = -335.87082
-offset_top = 144.1262
-offset_right = -320.87082
-offset_bottom = 167.1262
+offset_left = -398.98514
+offset_top = 223.19319
+offset_right = -383.98514
+offset_bottom = 249.19319
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "1"
 
 [node name="Label2" type="Label" parent="Control2" unique_id=1182567198]
+texture_filter = 1
 layout_mode = 0
-offset_left = -297.09393
-offset_top = 156.15251
-offset_right = -282.09393
-offset_bottom = 179.15251
+offset_left = -359.1402
+offset_top = 236.45706
+offset_right = -342.1402
+offset_bottom = 262.45706
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "2"
 
 [node name="Label3" type="Label" parent="Control2" unique_id=1482542455]
+texture_filter = 1
 layout_mode = 0
-offset_left = -258.5297
-offset_top = 168.57248
-offset_right = -248.5297
-offset_bottom = 191.57248
+offset_left = -312.65445
+offset_top = 243.08897
+offset_right = -295.65445
+offset_bottom = 269.089
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "3"
 
 [node name="Label4" type="Label" parent="Control2" unique_id=1592208144]
+texture_filter = 1
 layout_mode = 0
-offset_left = -222.35916
-offset_top = 169.16827
-offset_right = -207.35916
-offset_bottom = 192.16827
+offset_left = -266.1687
+offset_top = 256.35284
+offset_right = -246.1687
+offset_bottom = 282.35284
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "4"
 
 [node name="Label5" type="Label" parent="Control2" unique_id=770395946]
+texture_filter = 1
 layout_mode = 0
-offset_left = -183.77386
-offset_top = 182.99248
-offset_right = -168.77386
-offset_bottom = 205.99248
+offset_left = -219.68295
+offset_top = 262.98474
+offset_right = -201.68295
+offset_bottom = 288.98474
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "5"
 
 [node name="Label6" type="Label" parent="Control2" unique_id=1098280870]
+texture_filter = 1
 layout_mode = 0
-offset_left = -141.98651
-offset_top = 182.59879
-offset_right = -126.98651
-offset_bottom = 205.59879
+offset_left = -179.83801
+offset_top = 269.61667
+offset_right = -162.83801
+offset_bottom = 295.61667
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "6"
 
 [node name="Label7" type="Label" parent="Control2" unique_id=1296236070]
+texture_filter = 1
 layout_mode = 0
-offset_left = -106.81595
-offset_top = 187.19983
-offset_right = -91.81595
-offset_bottom = 210.19983
+offset_left = -133.35228
+offset_top = 276.2486
+offset_right = -114.35228
+offset_bottom = 302.2486
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "7"
 
 [node name="Label8" type="Label" parent="Control2" unique_id=1595687876]
+texture_filter = 1
 layout_mode = 0
-offset_left = -72.24646
-offset_top = 190.6093
-offset_right = -57.24646
-offset_bottom = 213.6093
+offset_left = -86.86653
+offset_top = 282.88052
+offset_right = -68.86653
+offset_bottom = 308.88052
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "8"
 
 [node name="Label9" type="Label" parent="Control2" unique_id=1017573135]
+texture_filter = 1
 layout_mode = 0
-offset_left = -32.86328
-offset_top = 185.60403
-offset_right = -17.863281
-offset_bottom = 208.60403
+offset_left = -40.380768
+offset_top = 282.88052
+offset_right = -22.380768
+offset_bottom = 308.88052
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "9"
 
 [node name="Label10" type="Label" parent="Control2" unique_id=1054588658]
+texture_filter = 1
 layout_mode = 0
-offset_left = -1.1074524
-offset_top = 183.59879
-offset_right = 17.892548
-offset_bottom = 206.59879
+offset_left = -0.5358448
+offset_top = 282.88052
+offset_right = 26.464155
+offset_bottom = 308.88052
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "10"
 
 [node name="Label11" type="Label" parent="Control2" unique_id=423198553]
+texture_filter = 1
 layout_mode = 0
-offset_left = 36.472565
-offset_top = 183.59877
-offset_right = 55.472565
-offset_bottom = 206.59877
+offset_left = 45.94989
+offset_top = 282.88055
+offset_right = 68.94989
+offset_bottom = 308.88055
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "11"
 
 [node name="Label12" type="Label" parent="Control2" unique_id=129300857]
+texture_filter = 1
 layout_mode = 0
-offset_left = 72.845245
-offset_top = 181.59352
-offset_right = 91.845245
-offset_bottom = 204.59352
+offset_left = 92.435646
+offset_top = 276.2486
+offset_right = 120.435646
+offset_bottom = 302.2486
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "12"
 
 [node name="Label13" type="Label" parent="Control2" unique_id=145115324]
+texture_filter = 1
 layout_mode = 0
-offset_left = 109.026276
-offset_top = 179.58826
-offset_right = 128.02628
-offset_bottom = 202.58826
+offset_left = 138.92142
+offset_top = 276.24863
+offset_right = 166.92142
+offset_bottom = 302.24863
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "13"
 
 [node name="Label14" type="Label" parent="Control2" unique_id=1773406988]
+texture_filter = 1
 layout_mode = 0
-offset_left = 147.39368
-offset_top = 182.19983
-offset_right = 166.39368
-offset_bottom = 205.19983
+offset_left = 185.40715
+offset_top = 269.6167
+offset_right = 217.40715
+offset_bottom = 295.6167
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "14"
 
 [node name="Label15" type="Label" parent="Control2" unique_id=1850196615]
+texture_filter = 1
 layout_mode = 0
-offset_left = 186.37265
-offset_top = 171.5725
-offset_right = 205.37265
-offset_bottom = 194.5725
+offset_left = 231.89291
+offset_top = 262.98477
+offset_right = 261.8929
+offset_bottom = 288.98477
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "15"
 
 [node name="Label16" type="Label" parent="Control2" unique_id=1126197766]
+texture_filter = 1
 layout_mode = 0
-offset_left = 223.75055
-offset_top = 164.35988
-offset_right = 242.75055
-offset_bottom = 187.35988
+offset_left = 278.37863
+offset_top = 256.3528
+offset_right = 307.37863
+offset_bottom = 282.3528
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "16"
 
 [node name="Label17" type="Label" parent="Control2" unique_id=344912083]
+texture_filter = 1
 layout_mode = 0
-offset_left = 267.93695
-offset_top = 163.75882
-offset_right = 286.93695
-offset_bottom = 186.75882
+offset_left = 318.22363
+offset_top = 243.08902
+offset_right = 349.22363
+offset_bottom = 269.08902
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "17"
 
 [node name="Label18" type="Label" parent="Control2" unique_id=740239465]
+texture_filter = 1
 layout_mode = 0
-offset_left = 303.11273
-offset_top = 145.52515
-offset_right = 322.11273
-offset_bottom = 168.52515
+offset_left = 358.06854
+offset_top = 223.1932
+offset_right = 387.06854
+offset_bottom = 249.1932
+theme_override_fonts/font = ExtResource("22_yphuv")
+theme_override_font_sizes/font_size = 32
 text = "18"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=976393208 groups=["Camera"]]
@@ -492,26 +573,37 @@ position = Vector2(514.1502, 385.2068)
 scale = Vector2(1.2046702, 1.2062864)
 script = ExtResource("21_ol4ol")
 
+[node name="GhostMirror5" type="Sprite2D" parent="." unique_id=213676002]
+visible = false
+texture_filter = 1
+position = Vector2(496, 312)
+scale = Vector2(1.6630435, 1.6630436)
+texture = ExtResource("24_tpoa7")
+
 [node name="RedThreadLine1" type="Sprite2D" parent="." unique_id=1016163308]
 light_mask = 0
+texture_filter = 1
 position = Vector2(501.43893, 317.65186)
 scale = Vector2(2.5657747, 2.7810042)
 texture = ExtResource("22_ni87p")
 
 [node name="RedThreadLine2" type="Sprite2D" parent="." unique_id=113700332]
 light_mask = 0
+texture_filter = 1
 position = Vector2(501.43893, 317.65186)
 scale = Vector2(2.5657747, 2.7810042)
 texture = ExtResource("23_j7ksw")
 
 [node name="RedThreadLine3" type="Sprite2D" parent="." unique_id=1756227618]
 light_mask = 0
+texture_filter = 1
 position = Vector2(501.43893, 317.65186)
 scale = Vector2(2.5657747, 2.7810042)
 texture = ExtResource("24_dtltw")
 
 [node name="RedThreadLine4" type="Sprite2D" parent="." unique_id=2111777072]
 light_mask = 0
+texture_filter = 1
 position = Vector2(501.43893, 317.65186)
 scale = Vector2(2.5657747, 2.7810042)
 texture = ExtResource("25_yi28t")
@@ -547,6 +639,15 @@ stream = ExtResource("31_6ocqy")
 [node name="PlayEasy" parent="." unique_id=1213492285 instance=ExtResource("32_unyhi")]
 visible = false
 position = Vector2(-5, -21)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1939512119]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1208725208]
+material = SubResource("ShaderMaterial_yphuv")
+offset_right = 1024.0
+offset_bottom = 768.0
+color = Color(0, 0, 0, 1)
 
 [connection signal="pressed" from="Control/Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Control/Button2" to="." method="_on_button_2_pressed"]

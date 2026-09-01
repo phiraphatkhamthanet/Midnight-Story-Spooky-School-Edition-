@@ -25,9 +25,11 @@ pivot_offset = Vector2(69, 97)
 
 [node name="close" type="AudioStreamPlayer" parent="." unique_id=2070361622]
 stream = ExtResource("2_uwv35")
+bus = &"reverb"
 
 [node name="open" type="AudioStreamPlayer" parent="." unique_id=173984189]
 stream = ExtResource("3_0v3ho")
+bus = &"reverb"
 
 [connection signal="mouse_entered" from="TextureRect" to="." method="_on_texture_rect_mouse_entered"]
 [connection signal="mouse_exited" from="TextureRect" to="." method="_on_texture_rect_mouse_exited"]

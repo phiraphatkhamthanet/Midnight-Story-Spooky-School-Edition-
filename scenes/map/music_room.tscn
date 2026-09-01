@@ -8,12 +8,19 @@
 [ext_resource type="Resource" uid="uid://7rhdhnu2mr6f" path="res://scenes/item/mairanad.tres" id="6_gpgew"]
 [ext_resource type="Script" uid="uid://cjlnsjwjqd2sn" path="res://scenes/map/ranad.gd" id="7_gpgew"]
 [ext_resource type="AudioStream" uid="uid://chof3ytotbhm7" path="res://assets/freesound_community-jump-scare-sound-2-82831.mp3" id="8_rbkkk"]
-[ext_resource type="PackedScene" uid="uid://boysdcfxu2fd2" path="res://Dialog/HorrorDialogue.tscn" id="9_j4web"]
+[ext_resource type="PackedScene" uid="uid://boysdcfxu2fd2" path="res://dialog/horrorDialogue.tscn" id="9_j4web"]
+[ext_resource type="Shader" uid="uid://0t2rng13wih6" path="res://shader/fadesence.gdshader" id="10_acw7x"]
+[ext_resource type="Texture2D" uid="uid://rxapvxoxj8f2" path="res://assets/ghost_mirror4.png" id="11_e75qy"]
 
 [sub_resource type="NavigationPolygon" id="NavigationPolygon_1ucht"]
 vertices = PackedVector2Array(487, 755.9922, 254.22656, 755, 254.24219, 755, 663.75, 423.35156, 891.9922, 385.90625, 908.60156, 407.5703, 849.78125, 554.6094, 642.3828, 551.53906, 215.8125, 373.75, 374.78125, 414.6328, 316.64844, 425.71875, 61.992188, 750.3125, 108.34375, 579.6094, 253.14063, 564.8281, 1012.2031, 669.3203, 1015.59375, 754.03125, 398.67188, 536.5078, 323.4297, 541.03125)
 polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2), PackedInt32Array(3, 4, 5, 6, 7), PackedInt32Array(8, 4, 3, 9), PackedInt32Array(10, 8, 9), PackedInt32Array(2, 11, 12, 13), PackedInt32Array(6, 14, 15, 0, 7), PackedInt32Array(16, 7, 0, 2, 13, 17), PackedInt32Array(9, 16, 17, 10)])
 outlines = Array[PackedVector2Array]([PackedVector2Array(49, 760, 112, 528, 174, 363, 897, 376, 920, 406, 862, 551, 1022, 664, 1026, 764, 487, 766, 254, 765), PackedVector2Array(407, 527, 634, 541, 652, 433, 387, 425), PackedVector2Array(148, 451, 104, 570, 251, 555, 313, 534, 307, 432, 177, 365)])
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_e75qy"]
+shader = ExtResource("10_acw7x")
+shader_parameter/fade = 4
+shader_parameter/tiling = 110
 
 [node name="MusicRoom" type="Node2D" unique_id=1840016990]
 
@@ -24,7 +31,15 @@ scale = Vector2(2.6714787, 2.649747)
 texture = ExtResource("1_jhodl")
 metadata/_edit_lock_ = true
 
+[node name="GhostMirror4" type="Sprite2D" parent="." unique_id=499789696]
+modulate = Color(0.058315247, 0.058315247, 0.11528144, 1)
+texture_filter = 1
+position = Vector2(513, 244)
+scale = Vector2(1.0788044, 1.0788044)
+texture = ExtResource("11_e75qy")
+
 [node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=79912504]
+position = Vector2(0, -21)
 navigation_polygon = SubResource("NavigationPolygon_1ucht")
 
 [node name="Player" parent="." unique_id=1354606420 instance=ExtResource("2_drnjh")]
@@ -67,3 +82,12 @@ required_item_id = "mairanad"
 stream = ExtResource("8_rbkkk")
 
 [node name="HorrorDialogueUI" parent="." unique_id=577547350 instance=ExtResource("9_j4web")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1727751339]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=251475203]
+material = SubResource("ShaderMaterial_e75qy")
+offset_right = 1024.0
+offset_bottom = 768.0
+color = Color(0, 0, 0, 1)

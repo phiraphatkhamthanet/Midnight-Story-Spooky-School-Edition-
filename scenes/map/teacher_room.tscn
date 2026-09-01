@@ -10,15 +10,15 @@
 [ext_resource type="Texture2D" uid="uid://bcgp5p06f0yby" path="res://assets/teacher_room_mask2.png" id="8_hj8ry"]
 [ext_resource type="PackedScene" uid="uid://bc3tmocxalla1" path="res://scenes/ui/hud.tscn" id="9_ic8iw"]
 [ext_resource type="PackedScene" uid="uid://dlcg4pe1by2de" path="res://scenes/item_pickup.tscn" id="11_tipe7"]
-[ext_resource type="Resource" uid="uid://byffniek4qhs3" path="res://scenes/item/Plunger.tres" id="12_u286n"]
+[ext_resource type="Resource" uid="uid://byffniek4qhs3" path="res://scenes/item/plunger.tres" id="12_u286n"]
 [ext_resource type="PackedScene" uid="uid://d3kksyckj4pq2" path="res://interactable.tscn" id="13_tipe7"]
-[ext_resource type="Script" uid="uid://skhaqr8yrix7" path="res://interactable.gd" id="13_u286n"]
-[ext_resource type="Texture2D" uid="uid://cthwmateuq287" path="res://assets/Useitem/toilet_ladder.png" id="14_l26s7"]
+[ext_resource type="Texture2D" uid="uid://cthwmateuq287" path="res://assets/useitem/toilet_ladder.png" id="14_l26s7"]
 [ext_resource type="Script" uid="uid://cyrdnbrt7xwn4" path="res://scenes/map/toilet_ladder.gd" id="15_bpsxg"]
-[ext_resource type="PackedScene" uid="uid://boysdcfxu2fd2" path="res://Dialog/HorrorDialogue.tscn" id="16_bpsxg"]
+[ext_resource type="PackedScene" uid="uid://boysdcfxu2fd2" path="res://dialog/horrorDialogue.tscn" id="16_bpsxg"]
 [ext_resource type="Texture2D" uid="uid://bnq36m4capb55" path="res://assets/law.png" id="17_ovm5j"]
-[ext_resource type="Texture2D" uid="uid://dh04hfrblkkeb" path="res://assets/Useitem/261420-200.png" id="18_ccl2o"]
+[ext_resource type="Texture2D" uid="uid://dh04hfrblkkeb" path="res://assets/useitem/261420-200.png" id="18_ccl2o"]
 [ext_resource type="Script" uid="uid://cnmlrltyb8bwk" path="res://scenes/map/exit_kadad.gd" id="18_l7its"]
+[ext_resource type="Shader" uid="uid://0t2rng13wih6" path="res://shader/fadesence.gdshader" id="20_j4ak3"]
 [ext_resource type="Script" uid="uid://dnlpeguus2f6v" path="res://scenes/map/open_kadad.gd" id="20_s1j3h"]
 
 [sub_resource type="NavigationPolygon" id="NavigationPolygon_jrnie"]
@@ -28,6 +28,11 @@ outlines = Array[PackedVector2Array]([PackedVector2Array(133, 672, 398, 537.21, 
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_s1j3h"]
 radius = 55.027267
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dw6j2"]
+shader = ExtResource("20_j4ak3")
+shader_parameter/fade = 4
+shader_parameter/tiling = 110
 
 [node name="TeacherRoom" type="Node2D" unique_id=1446283382]
 y_sort_enabled = true
@@ -99,7 +104,6 @@ metadata/_edit_lock_ = true
 [node name="interactable" parent="." unique_id=53027259 instance=ExtResource("13_tipe7")]
 position = Vector2(559.99994, 433)
 scale = Vector2(3.2400012, 5.1999993)
-script = ExtResource("13_u286n")
 interactable_id = "1"
 trigger_once = true
 required_item_id = "ladder"
@@ -159,6 +163,15 @@ script = ExtResource("20_s1j3h")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="exit2" unique_id=23479097]
 position = Vector2(4.500061, 5.5)
 shape = SubResource("CircleShape2D_s1j3h")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1433000517]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1476957102]
+material = SubResource("ShaderMaterial_dw6j2")
+offset_right = 1024.0
+offset_bottom = 768.0
+color = Color(0, 0, 0, 1)
 
 [connection signal="interacted" from="interactable" to="ItemPickup" method="_on_interactable_interacted"]
 [connection signal="interacted" from="interactable" to="ToiletLadder" method="_on_interactable_triggered"]

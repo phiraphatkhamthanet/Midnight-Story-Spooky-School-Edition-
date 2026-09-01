@@ -4,11 +4,17 @@
 [ext_resource type="PackedScene" uid="uid://st0tonyvq0q7" path="res://scenes/player.tscn" id="2_imytv"]
 [ext_resource type="PackedScene" uid="uid://dlwl01dysvccq" path="res://scenes/map/exit_trigger.tscn" id="3_uty1q"]
 [ext_resource type="PackedScene" uid="uid://bc3tmocxalla1" path="res://scenes/ui/hud.tscn" id="4_ovjpm"]
+[ext_resource type="Shader" uid="uid://0t2rng13wih6" path="res://shader/fadesence.gdshader" id="5_xtnjb"]
 
 [sub_resource type="NavigationPolygon" id="NavigationPolygon_uty1q"]
 vertices = PackedVector2Array(1014.27344, 511.6172, 249.39063, 757.0078, 2.6484375, 759.8672, 10.5, 635.2422, 1017.5078, 427.3672)
 polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4)])
 outlines = Array[PackedVector2Array]([PackedVector2Array(1, 627, 1028, 415, 1024, 519, 251, 767, -8, 770)])
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_uby3e"]
+shader = ExtResource("5_xtnjb")
+shader_parameter/fade = 4
+shader_parameter/tiling = 110
 
 [node name="Hallway" type="Node2D" unique_id=1615868736]
 
@@ -59,3 +65,12 @@ target_spawn_name = "from_Hallway"
 position = Vector2(554, 625)
 
 [node name="HUD" parent="." unique_id=1311837888 instance=ExtResource("4_ovjpm")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1932408322]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1053495083]
+material = SubResource("ShaderMaterial_uby3e")
+offset_right = 1024.0
+offset_bottom = 768.0
+color = Color(0, 0, 0, 1)

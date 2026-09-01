@@ -11,6 +11,19 @@ signal choose_escape
 @onready var escape_button: Button = $Panel/EscapeButton
 
 func _ready() -> void:
+	$ColorRect.visible = true
+	var mat = $ColorRect.material
+	mat.set_shader_parameter("fade",0)
+	await get_tree().create_timer(0.5).timeout
+	mat.set_shader_parameter("fade",1)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",2)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",3)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",4)
+	await get_tree().create_timer(0.25).timeout
+	$ColorRect.visible = false
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	find_friend_button.pressed.connect(_on_find_friend_pressed)
 	escape_button.pressed.connect(_on_escape_pressed)
@@ -24,9 +37,9 @@ func _on_find_friend_pressed() -> void:
 func _on_escape_pressed() -> void:
 	if GameState.is_event_done(event_id):
 		get_tree().change_scene_to_file(
-				"res://scenes/True ending.tscn"
+				"res://scenes/true_ending.tscn"
 			)
 	else:
 		get_tree().change_scene_to_file(
-				"res://scenes/Escape_ending.tscn"
+				"res://scenes/escape_ending.tscn"
 			)

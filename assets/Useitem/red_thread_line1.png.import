@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bgj2abjd2i0h2"
-path="res://.godot/imported/red_thread_line1.png-4d82296b0527c19744d5d17fab58c870.ctex"
+path="res://.godot/imported/red_thread_line1.png-d9359ed9c03fde4c4fd22f4c0df88706.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Useitem/red_thread_line1.png"
-dest_files=["res://.godot/imported/red_thread_line1.png-4d82296b0527c19744d5d17fab58c870.ctex"]
+source_file="res://assets/useitem/red_thread_line1.png"
+dest_files=["res://.godot/imported/red_thread_line1.png-d9359ed9c03fde4c4fd22f4c0df88706.ctex"]
 
 [params]
 

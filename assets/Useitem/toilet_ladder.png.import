@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cthwmateuq287"
-path="res://.godot/imported/toilet_ladder.png-60d4509b6150651d56d83ec8fcd5647a.ctex"
+path="res://.godot/imported/toilet_ladder.png-db2fa3f2d19f1e7efbcc95853f8581f2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Useitem/toilet_ladder.png"
-dest_files=["res://.godot/imported/toilet_ladder.png-60d4509b6150651d56d83ec8fcd5647a.ctex"]
+source_file="res://assets/useitem/toilet_ladder.png"
+dest_files=["res://.godot/imported/toilet_ladder.png-db2fa3f2d19f1e7efbcc95853f8581f2.ctex"]
 
 [params]
 

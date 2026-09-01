@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dailid7krvfm4"
-path="res://.godot/imported/circle_red_thread.png-dd809a512fe44628c45ae6106dcef021.ctex"
+path="res://.godot/imported/circle_red_thread.png-7fe7ced5010decab01a216e1aeab2fc4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Useitem/circle_red_thread.png"
-dest_files=["res://.godot/imported/circle_red_thread.png-dd809a512fe44628c45ae6106dcef021.ctex"]
+source_file="res://assets/useitem/circle_red_thread.png"
+dest_files=["res://.godot/imported/circle_red_thread.png-7fe7ced5010decab01a216e1aeab2fc4.ctex"]
 
 [params]
 

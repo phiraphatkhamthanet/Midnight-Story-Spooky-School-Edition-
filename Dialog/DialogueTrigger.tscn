@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d11ora8wmr2dl"]
 
-[ext_resource type="Script" uid="uid://cufv3x5ts02bd" path="res://Dialog/dialogue_trigger.gd" id="1_gcgf4"]
+[ext_resource type="Script" uid="uid://cufv3x5ts02bd" path="res://dialog/dialogue_trigger.gd" id="1_gcgf4"]
 
 [sub_resource type="RectangleShape2D" id="TriggerShape"]
 size = Vector2(96, 96)

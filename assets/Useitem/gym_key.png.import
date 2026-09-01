@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bp22fusyroume"
-path="res://.godot/imported/gym_key.png-b82092ad4c2594035c0be02634ee4e83.ctex"
+path="res://.godot/imported/gym_key.png-abfbd25499176e7f997cdb68f4955442.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Useitem/gym_key.png"
-dest_files=["res://.godot/imported/gym_key.png-b82092ad4c2594035c0be02634ee4e83.ctex"]
+source_file="res://assets/useitem/gym_key.png"
+dest_files=["res://.godot/imported/gym_key.png-abfbd25499176e7f997cdb68f4955442.ctex"]
 
 [params]
 

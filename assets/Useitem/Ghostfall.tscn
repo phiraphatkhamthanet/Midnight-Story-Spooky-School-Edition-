@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dv18635ict1i3"]
 
-[ext_resource type="Script" uid="uid://cx647es5w4vde" path="res://assets/Useitem/ghostfall.gd" id="1_hhxfo"]
-[ext_resource type="Texture2D" uid="uid://bbl2yp5gx0ss6" path="res://assets/Useitem/ghost_fall1.png" id="1_uk4qi"]
+[ext_resource type="Script" uid="uid://cx647es5w4vde" path="res://assets/useitem/ghostfall.gd" id="1_hhxfo"]
+[ext_resource type="Texture2D" uid="uid://bbl2yp5gx0ss6" path="res://assets/useitem/ghost_fall1.png" id="1_uk4qi"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
 radius = 21.0
@@ -11,6 +11,7 @@ height = 112.0
 script = ExtResource("1_hhxfo")
 
 [node name="GhostFall1" type="Sprite2D" parent="." unique_id=880014255]
+texture_filter = 1
 position = Vector2(2.999999, 15)
 scale = Vector2(1.9137931, 1.386076)
 texture = ExtResource("1_uk4qi")

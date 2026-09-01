@@ -15,20 +15,24 @@ config/version="1.0"
 run/main_scene="uid://bbet1g3sc6oiq"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/image="uid://ctdda8ohda5sd"
 config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="uid://c1jt7op745m7l"
 
 [autoload]
 
 Global="*res://scripts/global.gd"
 GameState="*uid://qqnb43nqq6gx"
-Inventory="*res://autoload/Inventory.gd"
+Inventory="*res://autoload/inventory.gd"
 
 [display]
 
 window/size/viewport_width=1024
 window/size/viewport_height=768
-window/stretch/mode="viewport"
-window/stretch/aspect="keep_height"
+window/stretch/mode="canvas_items"
 
 [editor]
 

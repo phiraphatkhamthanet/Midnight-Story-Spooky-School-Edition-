@@ -8,6 +8,19 @@ var hover_cursor: Texture2D
 
 func _ready() -> void:
 	# โหลด Cursor
+	$CanvasLayer.visible = true
+	var mat = $CanvasLayer/ColorRect.material
+	mat.set_shader_parameter("fade",0)
+	await get_tree().create_timer(0.5).timeout
+	mat.set_shader_parameter("fade",1)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",2)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",3)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",4)
+	await get_tree().create_timer(0.25).timeout
+	$CanvasLayer.visible = false
 	var img := preload("res://assets/mockup/cursor/tile_0035.png").get_image()
 
 	img.resize(
@@ -41,4 +54,16 @@ func _on_button_mouse_exited() -> void:
 	)
 
 func _on_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/Main.tscn")
+	$CanvasLayer.visible = true
+	var mat = $CanvasLayer/ColorRect.material
+	mat.set_shader_parameter("fade",4)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",3)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",2)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",1)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",0)
+	await get_tree().create_timer(1.0).timeout
+	get_tree().change_scene_to_file("res://scenes/main.tscn")

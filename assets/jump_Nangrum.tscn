@@ -8,6 +8,7 @@ size = Vector2(1060, 804)
 [node name="JumpNangrum" type="Area2D" unique_id=776228258]
 
 [node name="UntitledDesign(2)" type="Sprite2D" parent="." unique_id=682456544]
+modulate = Color(0.39405483, 0.4875958, 0.5741211, 1)
 position = Vector2(491.00003, 390)
 scale = Vector2(0.5165, 0.5452616)
 texture = ExtResource("1_6hix4")

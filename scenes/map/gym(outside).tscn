@@ -8,11 +8,17 @@
 [ext_resource type="PackedScene" uid="uid://bc3tmocxalla1" path="res://scenes/ui/hud.tscn" id="5_gn0av"]
 [ext_resource type="AudioStream" uid="uid://dfc4kbafk8k56" path="res://assets/dragon-studio-door-slam-478362.mp3" id="7_ju6c3"]
 [ext_resource type="AudioStream" uid="uid://bigqwmmnplf3o" path="res://assets/tanweraman-old-door-sound-night-time-505140.mp3" id="8_j37eb"]
+[ext_resource type="Shader" uid="uid://0t2rng13wih6" path="res://shader/fadesence.gdshader" id="9_j37eb"]
 
 [sub_resource type="NavigationPolygon" id="NavigationPolygon_prqyi"]
 vertices = PackedVector2Array(1015.1172, 757.0078, 6, 758.97656, 5.9921875, 632.8906, 1016.8594, 622.10156)
 polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
 outlines = Array[PackedVector2Array]([PackedVector2Array(-4, 623, -4, 769, 1025, 767, 1027, 612)])
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_oqiak"]
+shader = ExtResource("9_j37eb")
+shader_parameter/fade = 4
+shader_parameter/tiling = 110
 
 [node name="Gym(outside)" type="Node2D" unique_id=1039147249]
 script = ExtResource("1_j37eb")
@@ -57,12 +63,23 @@ position = Vector2(-0.65511614, -240.87828)
 
 [node name="tryopen" type="AudioStreamPlayer" parent="." unique_id=359207835]
 stream = ExtResource("7_ju6c3")
+bus = &"reverb"
 
 [node name="open" type="AudioStreamPlayer" parent="." unique_id=784051278]
 stream = ExtResource("8_j37eb")
+bus = &"reverb"
 
 [node name="to_gym" parent="." unique_id=1843901475 instance=ExtResource("4_76ynw")]
 position = Vector2(514, 409.00003)
 scale = Vector2(4.579341, -1.9673512)
 target_scene = "uid://doxdfbi7pt8gd"
 target_spawn_name = "from_outside"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1498776954]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=576470007]
+material = SubResource("ShaderMaterial_oqiak")
+offset_right = 1024.0
+offset_bottom = 768.0
+color = Color(0, 0, 0, 1)

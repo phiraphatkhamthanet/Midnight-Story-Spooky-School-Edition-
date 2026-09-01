@@ -9,10 +9,12 @@ var current_index := 0
 var i = 0
 
 func _ready() -> void:
+	$GhostMirror5.self_modulate.a = 0.0
+	$GhostMirror5.visible = true
 	# ถ้าเคยทำ Event นี้แล้ว
 	if GameState.is_event_done(event_id):
 		get_tree().change_scene_to_file(
-				"res://scenes/map/music room.tscn"
+				"res://scenes/map/music_room.tscn"
 			)
 
 func check_note(note: int):
@@ -33,7 +35,7 @@ func check_note(note: int):
 			await get_tree().create_timer(3.4).timeout
 			GameState.finish_ranad = true
 			get_tree().change_scene_to_file(
-				"res://scenes/map/music room.tscn"
+				"res://scenes/map/music_room.tscn"
 			)
 			return  # สำคัญมาก ป้องกันไม่ให้ไปเข้าเงื่อนไขผิดด้านล่าง
 
@@ -46,6 +48,8 @@ func check_note(note: int):
 		var line = get_node("RedThreadLine%d" % (i + 1))
 		line.visible = false
 		i += 1
+		
+		$GhostMirror5.self_modulate.a += 0.1
 
 		$Jump.play()
 
@@ -58,7 +62,7 @@ func check_note(note: int):
 
 			await get_tree().create_timer(7.6).timeout
 			get_tree().change_scene_to_file(
-				"res://scenes/map/music room.tscn"
+				"res://scenes/map/music_room.tscn"
 			)
 		
 func sequence_complete():

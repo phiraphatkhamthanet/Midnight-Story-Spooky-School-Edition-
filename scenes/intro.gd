@@ -8,6 +8,19 @@ var current_dialog := 1
 
 
 func _ready() -> void:
+	$CanvasLayer.visible = true
+	var mat = $CanvasLayer/ColorRect.material
+	mat.set_shader_parameter("fade",0)
+	await get_tree().create_timer(0.5).timeout
+	mat.set_shader_parameter("fade",1)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",2)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",3)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",4)
+	await get_tree().create_timer(0.25).timeout
+	$CanvasLayer.visible = false
 	# ซ่อน First_in ทุก Label
 	for n in range(1, 7):
 		first_in.get_node("Label%d" % n).hide()
@@ -77,4 +90,16 @@ func _on_next_pressed() -> void:
 
 
 func _on_start_pressed() -> void:
+	$CanvasLayer.visible = true
+	var mat = $CanvasLayer/ColorRect.material
+	mat.set_shader_parameter("fade",4)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",3)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",2)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",1)
+	await get_tree().create_timer(0.25).timeout
+	mat.set_shader_parameter("fade",0)
+	await get_tree().create_timer(1.0).timeout
 	get_tree().change_scene_to_file("res://scenes/map/map.tscn")
