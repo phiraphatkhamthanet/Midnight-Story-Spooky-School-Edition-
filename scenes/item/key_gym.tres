@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cd11a0icgvc6f"]
+
+[ext_resource type="Texture2D" uid="uid://bp22fusyroume" path="res://assets/Useitem/gym_key.png" id="1_5v5h6"]
+[ext_resource type="Script" uid="uid://cbrridkofuohy" path="res://scripts/item_data.gd" id="1_7erdt"]
+
+[resource]
+script = ExtResource("1_7erdt")
+id = "key_gym"
+item_name = "key_gym"
+icon = ExtResource("1_5v5h6")
+metadata/_custom_type_script = "uid://cbrridkofuohy"

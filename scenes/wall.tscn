@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dwh5rau48s8uq"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_uvhfp"]
+load_path = "res://.godot/imported/Brickwall4_Texture.png-6bd29c70b51e6392456599c4e2dc22dc.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
+size = Vector2(183, 184)
+
+[node name="Wall" type="Node2D" unique_id=175332070]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1874904182]
+
+[node name="Brickwall4Texture" type="Sprite2D" parent="StaticBody2D" unique_id=589492848]
+position = Vector2(-0.5000105, 3.8146973e-06)
+scale = Vector2(0.18066406, 0.18040918)
+texture = SubResource("CompressedTexture2D_uvhfp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=146246244]
+position = Vector2(-1.5, 1)
+shape = SubResource("RectangleShape2D_bhunq")

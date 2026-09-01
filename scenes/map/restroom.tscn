@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://c7o74im0cjhef"]
+
+[ext_resource type="Script" uid="uid://dwmvhmm4nl77k" path="res://scenes/map/restroom.gd" id="1_pbovy"]
+[ext_resource type="Texture2D" uid="uid://fj3sgqon8dum" path="res://assets/toilet.png" id="1_qc4f1"]
+[ext_resource type="PackedScene" uid="uid://st0tonyvq0q7" path="res://scenes/player.tscn" id="2_er273"]
+[ext_resource type="PackedScene" uid="uid://dlwl01dysvccq" path="res://scenes/map/exit_trigger.tscn" id="3_er273"]
+[ext_resource type="Texture2D" uid="uid://c5tg8ikiook1h" path="res://assets/toilet_mask1.png" id="4_hb2t6"]
+[ext_resource type="Texture2D" uid="uid://b2b8lq2o1m18u" path="res://assets/toilet_mask2.png" id="5_3yusk"]
+[ext_resource type="PackedScene" uid="uid://bc3tmocxalla1" path="res://scenes/ui/hud.tscn" id="6_3yusk"]
+[ext_resource type="PackedScene" uid="uid://dlcg4pe1by2de" path="res://scenes/item_pickup.tscn" id="7_qgcbj"]
+[ext_resource type="Resource" uid="uid://bktwbiobjuuac" path="res://scenes/item/ladder.tres" id="8_acwgj"]
+[ext_resource type="Resource" uid="uid://dlkb0a1wxf05h" path="res://scenes/item/redline.tres" id="9_acwgj"]
+[ext_resource type="PackedScene" uid="uid://boysdcfxu2fd2" path="res://Dialog/HorrorDialogue.tscn" id="10_7k70y"]
+[ext_resource type="PackedScene" uid="uid://h2fg06bbvpa3" path="res://assets/Useitem/skibidi.tscn" id="12_4fcsj"]
+[ext_resource type="AudioStream" uid="uid://b6lkjytvrv85r" path="res://assets/Useitem/skibidi-toilet.mp3" id="13_v4abp"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_svye3"]
+vertices = PackedVector2Array(326.92188, 603.72656, 296.5625, 578.53125, 383.47656, 582.97656, 383.47656, 582.9922, 735.9922, 547.21875, 818.3125, 548.89844, 962.47656, 718.14844, 759.8672, 719.6328, 741.02344, 601.59375, 147.40625, 555.21094, 27.65625, 549.09375, 66.74219, 506.2578, 189.71875, 517.1094, 187.59375, 538.6875, 395.0703, 722.27344, 293.8828, 704.7031, 299.04688, 651.28125, 149.10156, 275.84375, 220.60938, 274.25)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 7, 8), PackedInt32Array(9, 10, 11, 12, 13), PackedInt32Array(0, 3, 8, 7, 14, 15, 16), PackedInt32Array(16, 15, 9, 13), PackedInt32Array(17, 18, 12, 11)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(142, 266, 232, 264, 199.66016, 518.22736, 198, 535, 297, 635, 314, 606, 267, 567, 384, 573, 730, 591, 725, 537, 823, 539, 984, 728, 759.93665, 729.626, 394.26416, 732.27966, 289, 714, 143, 565, 6, 558, 58, 501)])
+
+[node name="Restroom" type="Node2D" unique_id=8976043]
+y_sort_enabled = true
+script = ExtResource("1_pbovy")
+
+[node name="Toilet" type="Sprite2D" parent="." unique_id=802186969]
+z_index = -1
+texture_filter = 1
+position = Vector2(515, 423.49997)
+scale = Vector2(2.6100004, 2.87)
+texture = ExtResource("1_qc4f1")
+metadata/_edit_lock_ = true
+
+[node name="Skibidi" parent="." unique_id=1523702420 instance=ExtResource("12_4fcsj")]
+visible = false
+light_mask = 0
+position = Vector2(463.99997, 472)
+scale = Vector2(0.469341, 0.48239464)
+
+[node name="Player" parent="." unique_id=1354606420 instance=ExtResource("2_er273")]
+position = Vector2(167.00002, 353)
+scale = Vector2(3.0801525, 3.1447232)
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=1241983081]
+navigation_polygon = SubResource("NavigationPolygon_svye3")
+
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=954583150]
+
+[node name="from_hall" type="Marker2D" parent="SpawnPoints" unique_id=1268792423]
+position = Vector2(149, 354)
+
+[node name="ExitTrigger" parent="." unique_id=1843901475 instance=ExtResource("3_er273")]
+position = Vector2(140, 152.00002)
+scale = Vector2(2.0725038, 1.0325003)
+target_scene = "uid://beyrqhtasyvn1"
+target_spawn_name = "to_hall"
+
+[node name="ToiletMask1" type="Sprite2D" parent="." unique_id=864216983]
+z_index = 1
+texture_filter = 1
+position = Vector2(511, 423.99997)
+scale = Vector2(2.585, 2.83)
+texture = ExtResource("4_hb2t6")
+metadata/_edit_lock_ = true
+
+[node name="ToiletMask2" type="Sprite2D" parent="." unique_id=1860999933]
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(199, 516)
+scale = Vector2(2.58, 2.8300002)
+texture = ExtResource("5_3yusk")
+offset = Vector2(120.93024, -34.805664)
+metadata/_edit_lock_ = true
+
+[node name="HUD" parent="." unique_id=1311837888 instance=ExtResource("6_3yusk")]
+
+[node name="ItemPickup" parent="." unique_id=395044644 instance=ExtResource("7_qgcbj")]
+position = Vector2(775, 561)
+scale = Vector2(1.8030593, 2.2794964)
+item_data = ExtResource("8_acwgj")
+normal_speaker = "Me"
+normal_dialogue_text = "This is a ladder i think i can do something with this.
+Interesting."
+
+[node name="ItemPickup2" parent="." unique_id=6334985 instance=ExtResource("7_qgcbj")]
+visibility_layer = 0
+position = Vector2(475, 528)
+item_data = ExtResource("9_acwgj")
+required_item_id = "plunger"
+required_speaker = "Me"
+required_dialogue_text = "It's a Sai-sin.
+I think it must be used."
+normal_speaker = "Me"
+normal_dialogue_text = "There is something stuck inside the toilet."
+
+[node name="HorrorDialogueUI" parent="." unique_id=577547350 instance=ExtResource("10_7k70y")]
+
+[node name="SkibidiToilet" type="AudioStreamPlayer" parent="." unique_id=1374008225]
+stream = ExtResource("13_v4abp")

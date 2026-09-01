@@ -1,8 +1,0 @@
-[gd_resource type="Resource" script_class="EventDialog" format=3 uid="uid://c0wbfx763xhpp"]
-
-[ext_resource type="Script" uid="uid://dmre6bkt4wekt" path="res://scripts/dialog_res.gd" id="1_3cql0"]
-
-[resource]
-script = ExtResource("1_3cql0")
-text = Array[String](["erpgmpaemgpsmgs,rg", "sfdgsdfgsdfg", "sfdgsdfgds", "fffffffffffffffff", "12324324234234234", "fff"])
-metadata/_custom_type_script = "uid://dmre6bkt4wekt"

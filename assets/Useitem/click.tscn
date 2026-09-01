@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c8uv3tkhb680r"]
+
+[ext_resource type="Script" uid="uid://dhbs01a2hejpy" path="res://assets/Useitem/click.gd" id="1_d6qdn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 15.033297
+
+[node name="Click" type="Area2D" unique_id=1139134719]
+script = ExtResource("1_d6qdn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1857586884]
+shape = SubResource("CircleShape2D_g4v7s")

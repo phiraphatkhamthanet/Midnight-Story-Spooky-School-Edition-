@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://dlt4njgjt6vch"]
+
+[ext_resource type="Texture2D" uid="uid://yhobmcba51gq" path="res://assets/classroom_front.png" id="1_rjj5o"]
+[ext_resource type="PackedScene" uid="uid://st0tonyvq0q7" path="res://scenes/player.tscn" id="2_dywfp"]
+[ext_resource type="PackedScene" uid="uid://dlwl01dysvccq" path="res://scenes/map/exit_trigger.tscn" id="3_dywfp"]
+[ext_resource type="Texture2D" uid="uid://6am5jnyuejm7" path="res://assets/classroom_front_mask12.png" id="4_3xukt"]
+[ext_resource type="Texture2D" uid="uid://pcb4hmvs5juw" path="res://assets/classroom_front_mask1.png" id="4_am5ic"]
+[ext_resource type="Texture2D" uid="uid://dsvcj7mhd6gcu" path="res://assets/classroom_front_mask2.png" id="6_6s4o8"]
+[ext_resource type="PackedScene" uid="uid://dlcg4pe1by2de" path="res://scenes/item_pickup.tscn" id="7_if3bc"]
+[ext_resource type="Resource" uid="uid://b54xy63xnls7x" path="res://scenes/item/key_teacher.tres" id="8_46iph"]
+[ext_resource type="PackedScene" uid="uid://bc3tmocxalla1" path="res://scenes/ui/hud.tscn" id="9_46iph"]
+[ext_resource type="Resource" uid="uid://cens1j5gwrbj6" path="res://scenes/item/tape.tres" id="10_o0av7"]
+[ext_resource type="PackedScene" uid="uid://boysdcfxu2fd2" path="res://Dialog/HorrorDialogue.tscn" id="11_0ibgl"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_am5ic"]
+vertices = PackedVector2Array(850.5703, 526.28125, 931.2969, 596.9297, 851.53125, 584.3906, 799.64844, 532.5078, 466.96094, 496.65625, 626.72656, 491.85938, 854.28125, 513.9531, 590.10156, 556.85156, 360.67188, 521.3125, 256.29688, 503, 1012.4297, 577.5625, 1014.8594, 758.97656, 804.03125, 758.78125, 847.3281, 596.27344, 650.1719, 617.3594, 546.72656, 758.53125, 586.5781, 569.96094, 353.40625, 641, 1011.1328, 480.29688, 1011.2969, 492.8672, 183.60156, 532.3828, 122.88281, 506.92188, 9.96875, 574.6719, 129.89844, 641, 9.046875, 758)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 0, 3, 7, 8, 9), PackedInt32Array(1, 10, 11, 12), PackedInt32Array(2, 1, 12, 13), PackedInt32Array(14, 13, 12, 15), PackedInt32Array(8, 7, 16, 17), PackedInt32Array(5, 18, 19, 6), PackedInt32Array(9, 8, 20, 21), PackedInt32Array(22, 21, 20, 23, 24), PackedInt32Array(15, 24, 23, 17), PackedInt32Array(15, 17, 16, 14)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(1021, 470, 1025, 769, 804.0134, 768.78467, 546.7177, 768.5338, -1, 768, 0, 569, 120, 497, 256, 493, 466.65933, 486.6664, 626.4325, 481.8628), PackedVector2Array(190, 542, 146, 631, 344, 631, 350, 532), PackedVector2Array(598, 566, 653, 607, 840, 587, 796, 543), PackedVector2Array(862, 523, 934, 586, 1022, 565, 1026, 501)])
+
+[node name="Classroom" type="Node2D" unique_id=963910679]
+y_sort_enabled = true
+
+[node name="ClassroomFront" type="Sprite2D" parent="." unique_id=101027321]
+texture_filter = 1
+position = Vector2(516.00006, 381)
+scale = Vector2(2.617083, 2.617083)
+texture = ExtResource("1_rjj5o")
+metadata/_edit_lock_ = true
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=1713022692]
+navigation_polygon = SubResource("NavigationPolygon_am5ic")
+
+[node name="Player" parent="." unique_id=1354606420 instance=ExtResource("2_dywfp")]
+position = Vector2(514.99994, 666)
+scale = Vector2(4.3399563, 4.4133887)
+
+[node name="ExitTrigger" parent="." unique_id=1843901475 instance=ExtResource("3_dywfp")]
+position = Vector2(523, 744)
+rotation = 3.1415927
+scale = Vector2(8.285654, 0.26631075)
+target_scene = "uid://beyrqhtasyvn1"
+target_spawn_name = "to)_hall"
+
+[node name="ClassroomFrontMask12" type="Sprite2D" parent="." unique_id=1664131742]
+position = Vector2(888.00006, 530)
+scale = Vector2(2.6597226, 2.6249998)
+texture = ExtResource("4_3xukt")
+offset = Vector2(21.900787, -11.523819)
+metadata/_edit_lock_ = true
+
+[node name="ClassroomFrontMask1" type="Sprite2D" parent="." unique_id=283530366]
+texture_filter = 1
+position = Vector2(714.06683, 557.7276)
+scale = Vector2(2.6275, 2.6100004)
+texture = ExtResource("4_am5ic")
+offset = Vector2(-75.57251, -68.28645)
+metadata/_edit_lock_ = true
+
+[node name="ClassroomFrontMask2" type="Sprite2D" parent="." unique_id=1218821452]
+texture_filter = 1
+position = Vector2(247, 625)
+scale = Vector2(2.6299999, 2.5733333)
+texture = ExtResource("6_6s4o8")
+offset = Vector2(102.281395, -94.818665)
+metadata/_edit_lock_ = true
+
+[node name="ItemPickup" parent="." unique_id=395044644 instance=ExtResource("7_if3bc")]
+position = Vector2(888, 497)
+item_data = ExtResource("8_46iph")
+normal_speaker = "Me"
+normal_dialogue_text = "This is a key.
+ It says \"Teacher room\" in the tag."
+
+[node name="HUD" parent="." unique_id=1311837888 instance=ExtResource("9_46iph")]
+
+[node name="ItemPickup2" parent="." unique_id=33601774 instance=ExtResource("7_if3bc")]
+z_index = 1
+position = Vector2(315.00003, 433)
+scale = Vector2(1.553812, 1.492369)
+item_data = ExtResource("10_o0av7")
+normal_speaker = "Me"
+normal_dialogue_text = "Tape ??
+What I can do with this."
+
+[node name="HorrorDialogueUI" parent="." unique_id=577547350 instance=ExtResource("11_0ibgl")]

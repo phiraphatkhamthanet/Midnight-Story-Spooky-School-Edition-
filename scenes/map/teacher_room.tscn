@@ -1,0 +1,168 @@
+[gd_scene format=3 uid="uid://gb74q2j47wl5"]
+
+[ext_resource type="Texture2D" uid="uid://b0ixwy8k67s83" path="res://assets/teacher_room.png" id="1_25325"]
+[ext_resource type="PackedScene" uid="uid://st0tonyvq0q7" path="res://scenes/player.tscn" id="2_wvyeo"]
+[ext_resource type="PackedScene" uid="uid://dlwl01dysvccq" path="res://scenes/map/exit_trigger.tscn" id="3_wvyeo"]
+[ext_resource type="Texture2D" uid="uid://f2bch4qj1nal" path="res://assets/desk1_mask1.png" id="4_jrnie"]
+[ext_resource type="Texture2D" uid="uid://cbbadfff2udei" path="res://assets/desk2.png" id="5_m0ar4"]
+[ext_resource type="Texture2D" uid="uid://nervbh7hbhv" path="res://assets/desk3_mask1.png" id="6_f61ec"]
+[ext_resource type="Texture2D" uid="uid://bpdcdrdhvyr4" path="res://assets/sidedesk.png" id="7_aqpax"]
+[ext_resource type="Texture2D" uid="uid://bcgp5p06f0yby" path="res://assets/teacher_room_mask2.png" id="8_hj8ry"]
+[ext_resource type="PackedScene" uid="uid://bc3tmocxalla1" path="res://scenes/ui/hud.tscn" id="9_ic8iw"]
+[ext_resource type="PackedScene" uid="uid://dlcg4pe1by2de" path="res://scenes/item_pickup.tscn" id="11_tipe7"]
+[ext_resource type="Resource" uid="uid://byffniek4qhs3" path="res://scenes/item/Plunger.tres" id="12_u286n"]
+[ext_resource type="PackedScene" uid="uid://d3kksyckj4pq2" path="res://interactable.tscn" id="13_tipe7"]
+[ext_resource type="Script" uid="uid://skhaqr8yrix7" path="res://interactable.gd" id="13_u286n"]
+[ext_resource type="Texture2D" uid="uid://cthwmateuq287" path="res://assets/Useitem/toilet_ladder.png" id="14_l26s7"]
+[ext_resource type="Script" uid="uid://cyrdnbrt7xwn4" path="res://scenes/map/toilet_ladder.gd" id="15_bpsxg"]
+[ext_resource type="PackedScene" uid="uid://boysdcfxu2fd2" path="res://Dialog/HorrorDialogue.tscn" id="16_bpsxg"]
+[ext_resource type="Texture2D" uid="uid://bnq36m4capb55" path="res://assets/law.png" id="17_ovm5j"]
+[ext_resource type="Texture2D" uid="uid://dh04hfrblkkeb" path="res://assets/Useitem/261420-200.png" id="18_ccl2o"]
+[ext_resource type="Script" uid="uid://cnmlrltyb8bwk" path="res://scenes/map/exit_kadad.gd" id="18_l7its"]
+[ext_resource type="Script" uid="uid://dnlpeguus2f6v" path="res://scenes/map/open_kadad.gd" id="20_s1j3h"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_jrnie"]
+vertices = PackedVector2Array(711.2422, 362.78906, 937.5, 411.0625, 850.1328, 447.84375, 700.21875, 395.5078, 823.71875, 483.4375, 842.1719, 577.1875, 791.6719, 542.0469, 723.8125, 629.27344, 761.6797, 739.9297, 677.2031, 690.52344, 616.77344, 664.2031, 503.79688, 749.3281, 521.3281, 701.2422, 384.9922, 498.71094, 529.0781, 411.28125, 683.8203, 437.1328, 643.35156, 482.6797, 604.1172, 524.8672, 550.6094, 557.3281, 412.4297, 541.09375, 761.21094, 577.6406, 215.67969, 759.8203, 148.4375, 675.35156, 513.7422, 623.4531)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 2, 1, 5, 6), PackedInt32Array(7, 6, 5, 8, 9), PackedInt32Array(10, 9, 8, 11, 12), PackedInt32Array(13, 14, 0, 3, 15, 16, 17, 18, 19), PackedInt32Array(20, 6, 7), PackedInt32Array(17, 20, 7, 18), PackedInt32Array(12, 11, 21, 22, 19, 23), PackedInt32Array(15, 4, 6, 16), PackedInt32Array(18, 23, 19)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(133, 672, 398, 537.21, 371, 495.50424, 525.1124, 401.99863, 711, 352.51303, 953, 404.14874, 851, 581.8948, 768, 749.7108, 504.15494, 759.32153, 211, 770), PackedVector2Array(697, 430.9596, 820, 471.6724, 834, 452.80548, 706, 408.12073), PackedVector2Array(622, 520.3291, 758, 566.00684, 775, 546.147, 646, 494.51126), PackedVector2Array(524, 625.58655, 530, 687.15216, 617, 653.3904, 674, 678.2152, 708, 633.53046, 555, 569.9788)])
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_s1j3h"]
+radius = 55.027267
+
+[node name="TeacherRoom" type="Node2D" unique_id=1446283382]
+y_sort_enabled = true
+
+[node name="TeacherRoom" type="Sprite2D" parent="." unique_id=1302075863]
+z_index = -1
+texture_filter = 1
+position = Vector2(515.00006, 387.5)
+scale = Vector2(2.5833333, 2.5833333)
+texture = ExtResource("1_25325")
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=2078850776]
+scale = Vector2(1, 1.0070549)
+navigation_polygon = SubResource("NavigationPolygon_jrnie")
+
+[node name="Player" parent="." unique_id=1354606420 instance=ExtResource("2_wvyeo")]
+position = Vector2(811, 420)
+scale = Vector2(2.146788, 2.146788)
+
+[node name="ExitTrigger" parent="." unique_id=1843901475 instance=ExtResource("3_wvyeo")]
+position = Vector2(871, 297)
+rotation = 0.078587376
+scale = Vector2(1.0505395, 0.71977854)
+target_scene = "uid://beyrqhtasyvn1"
+target_spawn_name = "to_hall"
+
+[node name="Desk1Mask1" type="Sprite2D" parent="." unique_id=597086619]
+texture_filter = 1
+position = Vector2(764, 438)
+scale = Vector2(2.595, 2.6166666)
+texture = ExtResource("4_jrnie")
+offset = Vector2(-96.72446, -19.299362)
+metadata/_edit_lock_ = true
+
+[node name="Desk2" type="Sprite2D" parent="." unique_id=220234825]
+texture_filter = 1
+position = Vector2(682, 513.00006)
+scale = Vector2(2.5699997, 2.5799997)
+texture = ExtResource("5_m0ar4")
+offset = Vector2(-64.591446, -48.06201)
+metadata/_edit_lock_ = true
+
+[node name="Desk3Mask1" type="Sprite2D" parent="." unique_id=28814778]
+texture_filter = 1
+position = Vector2(593.99994, 625)
+scale = Vector2(2.5774996, 2.5666668)
+texture = ExtResource("6_f61ec")
+offset = Vector2(-30.843872, -92.72725)
+metadata/_edit_lock_ = true
+
+[node name="Sidedesk" type="Sprite2D" parent="." unique_id=1016702567]
+texture_filter = 1
+position = Vector2(854, 710)
+scale = Vector2(2.5725, 2.5999997)
+texture = ExtResource("7_aqpax")
+offset = Vector2(-131.19534, -124.230804)
+metadata/_edit_lock_ = true
+
+[node name="ceil_fan_mask" type="Sprite2D" parent="." unique_id=847937327]
+z_index = 1
+texture_filter = 1
+position = Vector2(517, 386.5)
+scale = Vector2(2.585, 2.5566669)
+texture = ExtResource("8_hj8ry")
+metadata/_edit_lock_ = true
+
+[node name="HUD" parent="." unique_id=1311837888 instance=ExtResource("9_ic8iw")]
+
+[node name="interactable" parent="." unique_id=53027259 instance=ExtResource("13_tipe7")]
+position = Vector2(559.99994, 433)
+scale = Vector2(3.2400012, 5.1999993)
+script = ExtResource("13_u286n")
+interactable_id = "1"
+trigger_once = true
+required_item_id = "ladder"
+
+[node name="ItemPickup" parent="." unique_id=395044644 instance=ExtResource("11_tipe7")]
+z_index = 1
+position = Vector2(634, 408)
+item_data = ExtResource("12_u286n")
+required_item_id = "ladder"
+required_speaker = "Me"
+required_dialogue_text = "A Plunger??
+Why is it on a fan?"
+unlocked = false
+
+[node name="ToiletLadder" type="Sprite2D" parent="." unique_id=1136547510]
+visible = false
+y_sort_enabled = true
+position = Vector2(574, 487)
+scale = Vector2(2.4800003, 2.0400014)
+texture = ExtResource("14_l26s7")
+offset = Vector2(2.4193726, -15.686264)
+script = ExtResource("15_bpsxg")
+interactable_id = "1"
+
+[node name="HorrorDialogueUI" parent="." unique_id=577547350 instance=ExtResource("16_bpsxg")]
+
+[node name="Law" type="Sprite2D" parent="." unique_id=1478409389]
+visible = false
+z_index = 3
+position = Vector2(539, 386)
+scale = Vector2(0.5598959, 0.55668604)
+texture = ExtResource("17_ovm5j")
+
+[node name="exit" type="Area2D" parent="." unique_id=62761145]
+visible = false
+z_index = 3
+position = Vector2(663, 149)
+scale = Vector2(0.7345378, 0.7345378)
+script = ExtResource("18_l7its")
+
+[node name="Exit" type="Sprite2D" parent="exit" unique_id=1592938230]
+z_index = 3
+position = Vector2(3.5, 6.5)
+scale = Vector2(0.675, 0.655)
+texture = ExtResource("18_ccl2o")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="exit" unique_id=307440980]
+position = Vector2(4.500061, 5.5)
+shape = SubResource("CircleShape2D_s1j3h")
+
+[node name="exit2" type="Area2D" parent="." unique_id=950506905]
+z_index = 3
+position = Vector2(447, 307)
+scale = Vector2(0.7345378, 0.7345378)
+script = ExtResource("20_s1j3h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="exit2" unique_id=23479097]
+position = Vector2(4.500061, 5.5)
+shape = SubResource("CircleShape2D_s1j3h")
+
+[connection signal="interacted" from="interactable" to="ItemPickup" method="_on_interactable_interacted"]
+[connection signal="interacted" from="interactable" to="ToiletLadder" method="_on_interactable_triggered"]
+[connection signal="mouse_entered" from="exit" to="exit" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="exit" to="exit" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="exit2" to="exit2" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="exit2" to="exit2" method="_on_mouse_exited"]

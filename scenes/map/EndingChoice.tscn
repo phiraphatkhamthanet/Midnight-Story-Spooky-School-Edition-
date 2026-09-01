@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://n4hj7qnyfnpg"]
+
+[ext_resource type="Script" uid="uid://cyr2bwi5divkj" path="res://EndingChoice.gd" id="1_choice"]
+[ext_resource type="Texture2D" uid="uid://btqqvsrujfeg2" path="res://assets/map.png" id="2_lv7t6"]
+
+[node name="EndingChoice" type="CanvasLayer" unique_id=224374363]
+script = ExtResource("1_choice")
+
+[node name="Map" type="Sprite2D" parent="." unique_id=1245845526]
+position = Vector2(509.00003, 385)
+scale = Vector2(2.5892427, 2.589243)
+texture = ExtResource("2_lv7t6")
+
+[node name="Panel" type="Panel" parent="." unique_id=170599105]
+offset_left = 243.0
+offset_top = 273.0
+offset_right = 803.0
+offset_bottom = 553.0
+
+[node name="QuestionLabel" type="Label" parent="Panel" unique_id=957546887]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 35.0
+offset_right = 520.0
+offset_bottom = 100.0
+theme_override_font_sizes/font_size = 28
+text = "What is your decision?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FindFriendButton" type="Button" parent="Panel" unique_id=1450918058]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 155.0
+offset_right = 250.0
+offset_bottom = 220.0
+theme_override_font_sizes/font_size = 22
+text = "Stay.."
+
+[node name="EscapeButton" type="Button" parent="Panel" unique_id=371366282]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 155.0
+offset_right = 505.0
+offset_bottom = 220.0
+theme_override_font_sizes/font_size = 22
+text = "Escape"

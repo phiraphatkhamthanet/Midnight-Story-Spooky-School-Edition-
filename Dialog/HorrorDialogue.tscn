@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://boysdcfxu2fd2"]
+
+[ext_resource type="Script" uid="uid://cd0xc63dhrh0c" path="res://Dialog/dialogue_box.gd" id="1_3g0cg"]
+
+[sub_resource type="StyleBoxFlat" id="PanelStyle"]
+bg_color = Color(0.012, 0.008, 0.014, 0.97)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.36, 0.015, 0.045, 0.95)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.9)
+shadow_size = 20
+
+[sub_resource type="StyleBoxFlat" id="SpeakerStyle"]
+bg_color = Color(0.055, 0.008, 0.018, 0.98)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.55, 0.025, 0.06, 0.9)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="HorrorDialogueUI" type="CanvasLayer" unique_id=577547350]
+layer = 100
+script = ExtResource("1_3g0cg")
+
+[node name="DialoguePanel" type="Panel" parent="." unique_id=140821268]
+offset_left = 54.0
+offset_top = 569.0
+offset_right = 1151.0
+offset_bottom = 751.0
+scale = Vector2(0.840017, 0.9170083)
+mouse_filter = 2
+theme_override_styles/panel = SubResource("PanelStyle")
+
+[node name="Speaker" type="Label" parent="DialoguePanel" unique_id=727336360]
+layout_mode = 0
+offset_left = 820.0
+offset_top = 15.0
+offset_right = 1082.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(0.95, 0.72, 0.76, 1)
+theme_override_colors/font_shadow_color = Color(0.35, 0, 0.02, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("SpeakerStyle")
+text = "???"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Text" type="Label" parent="DialoguePanel" unique_id=92305326]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 61.0
+offset_right = 1080.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(0.9, 0.9, 0.88, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 25
+text = "บางอย่างกำลังมองคุณอยู่..."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2

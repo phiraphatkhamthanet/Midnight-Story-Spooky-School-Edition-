@@ -1,0 +1,570 @@
+[gd_scene format=3 uid="uid://cdau1fq6o0p1x"]
+
+[ext_resource type="Script" uid="uid://wns2ri2pb8sq" path="res://main.gd" id="1_mbx1n"]
+[ext_resource type="Texture2D" uid="uid://bmn5agj0yyklu" path="res://assets/play_music.png" id="2_gr6qg"]
+[ext_resource type="AudioStream" uid="uid://6ogjymxuusex" path="res://sound/1.ogg" id="3_e1jhc"]
+[ext_resource type="Script" uid="uid://bfoqhpjlmakf2" path="res://scenes/map/control.gd" id="3_w3lay"]
+[ext_resource type="AudioStream" uid="uid://nhcuqy5k5ya1" path="res://sound/2.ogg" id="4_pkeqc"]
+[ext_resource type="AudioStream" uid="uid://cfs3f16l4bsie" path="res://sound/3.ogg" id="5_e3e32"]
+[ext_resource type="AudioStream" uid="uid://b8kjowbo43jhe" path="res://sound/4.ogg" id="6_ni87p"]
+[ext_resource type="AudioStream" uid="uid://bqwdeuhwcxff5" path="res://sound/5.ogg" id="7_j7ksw"]
+[ext_resource type="AudioStream" uid="uid://bcgjp8a4ie1ux" path="res://sound/6.ogg" id="8_dtltw"]
+[ext_resource type="AudioStream" uid="uid://crxqcslg7u0xb" path="res://sound/7.ogg" id="9_yi28t"]
+[ext_resource type="AudioStream" uid="uid://driujac60urg2" path="res://sound/8.ogg" id="10_mte0i"]
+[ext_resource type="AudioStream" uid="uid://deiotae1x5xe0" path="res://sound/9.ogg" id="11_6ocqy"]
+[ext_resource type="AudioStream" uid="uid://m2thlaepvx2a" path="res://sound/10.ogg" id="12_unyhi"]
+[ext_resource type="AudioStream" uid="uid://co2srf47oscu4" path="res://sound/11.ogg" id="13_w3lay"]
+[ext_resource type="AudioStream" uid="uid://c0p0nowlttava" path="res://sound/12.ogg" id="14_ciuuq"]
+[ext_resource type="AudioStream" uid="uid://j6hufmdqvw8a" path="res://sound/13.ogg" id="15_2wnph"]
+[ext_resource type="AudioStream" uid="uid://chk8hx4b7srly" path="res://sound/14.ogg" id="16_v2wqs"]
+[ext_resource type="AudioStream" uid="uid://clseuh5o861sv" path="res://sound/15.ogg" id="17_ltobd"]
+[ext_resource type="AudioStream" uid="uid://ifijiyonnbha" path="res://sound/16.ogg" id="18_5wyw7"]
+[ext_resource type="AudioStream" uid="uid://vgnvwjettcky" path="res://sound/17.ogg" id="19_gdpiy"]
+[ext_resource type="AudioStream" uid="uid://fxba7ndtvgd1" path="res://sound/18.ogg" id="20_w4jrg"]
+[ext_resource type="Script" uid="uid://nte8o4wuhyiq" path="res://scripts/camera_shake.gd" id="21_ol4ol"]
+[ext_resource type="Texture2D" uid="uid://bgj2abjd2i0h2" path="res://assets/Useitem/red_thread_line1.png" id="22_ni87p"]
+[ext_resource type="Texture2D" uid="uid://cffwr0m5g80pi" path="res://assets/Useitem/red_thread_line2.png" id="23_j7ksw"]
+[ext_resource type="Texture2D" uid="uid://bidwon6ixvlyh" path="res://assets/Useitem/red_thread_line3.png" id="24_dtltw"]
+[ext_resource type="Texture2D" uid="uid://qlxs2rphdhei" path="res://assets/Useitem/red_thread_line4.png" id="25_yi28t"]
+[ext_resource type="AudioStream" uid="uid://bbjfo35fvgd3c" path="res://assets/freesound_community-cryo_outage-94622.mp3" id="26_mte0i"]
+[ext_resource type="Texture2D" uid="uid://dh04hfrblkkeb" path="res://assets/Useitem/261420-200.png" id="27_dtltw"]
+[ext_resource type="Script" uid="uid://ceke1e1sb5q1u" path="res://scenes/map/exit_triggergym.gd" id="27_yi28t"]
+[ext_resource type="AudioStream" uid="uid://5tldfeotlgag" path="res://assets/u_6dbry9y6qd-10-ghost-screaming-383166.mp3" id="29_yi28t"]
+[ext_resource type="PackedScene" uid="uid://dfmarrt4go8a6" path="res://assets/jump_Nangrum.tscn" id="30_mte0i"]
+[ext_resource type="AudioStream" uid="uid://bbdxp3wm1bg7a" path="res://assets/crowd_small_chil_ec049202_9klCwI6.mp3" id="31_6ocqy"]
+[ext_resource type="PackedScene" uid="uid://kx8xe5cl66px" path="res://assets/Useitem/Play_Easy.tscn" id="32_unyhi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 55.027267
+
+[node name="Node2D" type="Node2D" unique_id=533687200]
+script = ExtResource("1_mbx1n")
+
+[node name="PlayMusic2" type="Sprite2D" parent="." unique_id=1361146487]
+position = Vector2(499.64557, 374.26508)
+scale = Vector2(3.0614123, 2.9210713)
+texture = ExtResource("2_gr6qg")
+
+[node name="PlayMusic" type="Sprite2D" parent="." unique_id=1533551018]
+position = Vector2(499.64557, 374.26508)
+scale = Vector2(2.6382277, 2.6417673)
+texture = ExtResource("2_gr6qg")
+
+[node name="Control" type="Control" parent="." unique_id=85990682]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -87.0
+offset_top = 871.0
+offset_right = -47.0
+offset_bottom = 911.0
+scale = Vector2(1.1376752, 1.1337199)
+script = ExtResource("3_w3lay")
+
+[node name="Button" type="Button" parent="Control" unique_id=184771764]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 26.451002
+anchor_bottom = 5.3
+offset_left = 210.95653
+offset_top = -302.54388
+offset_right = -829.68225
+offset_bottom = -373.56424
+rotation = 0.7853982
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button" unique_id=97554717]
+position = Vector2(-52, -323)
+stream = ExtResource("3_e1jhc")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button2" type="Button" parent="Control" unique_id=671323175]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 249.63187
+offset_top = -290.19513
+offset_right = 269.96808
+offset_bottom = -138.04483
+rotation = 0.7853982
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button2" unique_id=1225659598]
+stream = ExtResource("4_pkeqc")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button3" type="Button" parent="Control" unique_id=1591466127]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 282.15436
+offset_top = -280.49252
+offset_right = 300.88797
+offset_bottom = -129.28464
+rotation = 0.6728948
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button3" unique_id=50929746]
+position = Vector2(-168, -323)
+stream = ExtResource("5_e3e32")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button4" type="Button" parent="Control" unique_id=1262922611]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 317.31378
+offset_top = -266.37976
+offset_right = 336.80652
+offset_bottom = -129.49124
+rotation = 0.6217734
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button4" unique_id=1399646819]
+stream = ExtResource("6_ni87p")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button5" type="Button" parent="Control" unique_id=106566399]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 352.47314
+offset_top = -269.02588
+offset_right = 371.9733
+offset_bottom = -120.82663
+rotation = 0.5265356
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button5" unique_id=698326316]
+stream = ExtResource("7_j7ksw")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button6" type="Button" parent="Control" unique_id=73352617]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 386.7536
+offset_top = -260.20535
+offset_right = 406.4322
+offset_bottom = -109.17291
+rotation = 0.4431438
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button6" unique_id=304715095]
+stream = ExtResource("8_dtltw")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button7" type="Button" parent="Control" unique_id=459977495]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 417.5181
+offset_top = -250.50278
+offset_right = 435.8811
+offset_bottom = -111.116684
+rotation = 0.2565197
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button7" unique_id=38201063]
+stream = ExtResource("9_yi28t")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button8" type="Button" parent="Control" unique_id=574874909]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 449.1616
+offset_top = -243.44637
+offset_right = 471.85468
+offset_bottom = -122.1738
+rotation = 0.1368693
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button8" unique_id=760678781]
+stream = ExtResource("10_mte0i")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button9" type="Button" parent="Control" unique_id=1503659645]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 486.07898
+offset_top = -243.4464
+offset_right = 505.90063
+offset_bottom = -109.39876
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button9" unique_id=826998287]
+stream = ExtResource("11_6ocqy")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button10" type="Button" parent="Control" unique_id=122182973]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 523.87537
+offset_top = -240.80023
+offset_right = 543.0737
+offset_bottom = -110.13913
+rotation = -0.055264227
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button10" unique_id=158429298]
+stream = ExtResource("12_unyhi")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button11" type="Button" parent="Control" unique_id=1862964573]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 558.15576
+offset_top = -238.15405
+offset_right = 577.2856
+offset_bottom = -118.91382
+rotation = -0.13313751
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button11" unique_id=61188449]
+stream = ExtResource("13_w3lay")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button12" type="Button" parent="Control" unique_id=892627070]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 590.6782
+offset_top = -244.32846
+offset_right = 611.11945
+offset_bottom = -112.96269
+rotation = -0.24866317
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button12" unique_id=94968328]
+stream = ExtResource("14_ciuuq")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button13" type="Button" parent="Control" unique_id=24526429]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 631.1117
+offset_top = -241.68228
+offset_right = 652.6934
+offset_bottom = -108.726395
+rotation = -0.31630695
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button13" unique_id=1731780738]
+stream = ExtResource("15_2wnph")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button14" type="Button" parent="Control" unique_id=1045351990]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 664.51306
+offset_top = -250.50284
+offset_right = 685.4651
+offset_bottom = -110.78519
+rotation = -0.41186956
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button14" unique_id=857137333]
+stream = ExtResource("16_v2wqs")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button15" type="Button" parent="Control" unique_id=1176575397]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 697.91455
+offset_top = -252.26689
+offset_right = 720.01697
+offset_bottom = -109.362656
+rotation = -0.52127856
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button15" unique_id=156074507]
+stream = ExtResource("17_ltobd")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button16" type="Button" parent="Control" unique_id=267535500]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 736.58984
+offset_top = -262.8516
+offset_right = 758.7818
+offset_bottom = -109.27234
+rotation = -0.58715004
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button16" unique_id=1039064137]
+stream = ExtResource("18_5wyw7")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button17" type="Button" parent="Control" unique_id=821742110]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 772.6283
+offset_top = -262.8515
+offset_right = 791.79755
+offset_bottom = -111.08423
+rotation = -0.7091346
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button17" unique_id=2094200888]
+stream = ExtResource("19_gdpiy")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Button18" type="Button" parent="Control" unique_id=1363821699]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 813.0616
+offset_top = -274.31818
+offset_right = 830.01776
+offset_bottom = -126.42822
+rotation = -0.7621968
+scale = Vector2(1.7133435, 0.8727683)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Control/Button18" unique_id=1067851995]
+stream = ExtResource("20_w4jrg")
+volume_db = 24.0
+max_polyphony = 8
+
+[node name="Control2" type="Control" parent="." unique_id=1952369850]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 512.6455
+offset_top = 386.76505
+offset_right = 552.6455
+offset_bottom = 426.76505
+scale = Vector2(1.2046702, 1.2062864)
+
+[node name="Label" type="Label" parent="Control2" unique_id=1172623702]
+layout_mode = 0
+offset_left = -335.87082
+offset_top = 144.1262
+offset_right = -320.87082
+offset_bottom = 167.1262
+text = "1"
+
+[node name="Label2" type="Label" parent="Control2" unique_id=1182567198]
+layout_mode = 0
+offset_left = -297.09393
+offset_top = 156.15251
+offset_right = -282.09393
+offset_bottom = 179.15251
+text = "2"
+
+[node name="Label3" type="Label" parent="Control2" unique_id=1482542455]
+layout_mode = 0
+offset_left = -258.5297
+offset_top = 168.57248
+offset_right = -248.5297
+offset_bottom = 191.57248
+text = "3"
+
+[node name="Label4" type="Label" parent="Control2" unique_id=1592208144]
+layout_mode = 0
+offset_left = -222.35916
+offset_top = 169.16827
+offset_right = -207.35916
+offset_bottom = 192.16827
+text = "4"
+
+[node name="Label5" type="Label" parent="Control2" unique_id=770395946]
+layout_mode = 0
+offset_left = -183.77386
+offset_top = 182.99248
+offset_right = -168.77386
+offset_bottom = 205.99248
+text = "5"
+
+[node name="Label6" type="Label" parent="Control2" unique_id=1098280870]
+layout_mode = 0
+offset_left = -141.98651
+offset_top = 182.59879
+offset_right = -126.98651
+offset_bottom = 205.59879
+text = "6"
+
+[node name="Label7" type="Label" parent="Control2" unique_id=1296236070]
+layout_mode = 0
+offset_left = -106.81595
+offset_top = 187.19983
+offset_right = -91.81595
+offset_bottom = 210.19983
+text = "7"
+
+[node name="Label8" type="Label" parent="Control2" unique_id=1595687876]
+layout_mode = 0
+offset_left = -72.24646
+offset_top = 190.6093
+offset_right = -57.24646
+offset_bottom = 213.6093
+text = "8"
+
+[node name="Label9" type="Label" parent="Control2" unique_id=1017573135]
+layout_mode = 0
+offset_left = -32.86328
+offset_top = 185.60403
+offset_right = -17.863281
+offset_bottom = 208.60403
+text = "9"
+
+[node name="Label10" type="Label" parent="Control2" unique_id=1054588658]
+layout_mode = 0
+offset_left = -1.1074524
+offset_top = 183.59879
+offset_right = 17.892548
+offset_bottom = 206.59879
+text = "10"
+
+[node name="Label11" type="Label" parent="Control2" unique_id=423198553]
+layout_mode = 0
+offset_left = 36.472565
+offset_top = 183.59877
+offset_right = 55.472565
+offset_bottom = 206.59877
+text = "11"
+
+[node name="Label12" type="Label" parent="Control2" unique_id=129300857]
+layout_mode = 0
+offset_left = 72.845245
+offset_top = 181.59352
+offset_right = 91.845245
+offset_bottom = 204.59352
+text = "12"
+
+[node name="Label13" type="Label" parent="Control2" unique_id=145115324]
+layout_mode = 0
+offset_left = 109.026276
+offset_top = 179.58826
+offset_right = 128.02628
+offset_bottom = 202.58826
+text = "13"
+
+[node name="Label14" type="Label" parent="Control2" unique_id=1773406988]
+layout_mode = 0
+offset_left = 147.39368
+offset_top = 182.19983
+offset_right = 166.39368
+offset_bottom = 205.19983
+text = "14"
+
+[node name="Label15" type="Label" parent="Control2" unique_id=1850196615]
+layout_mode = 0
+offset_left = 186.37265
+offset_top = 171.5725
+offset_right = 205.37265
+offset_bottom = 194.5725
+text = "15"
+
+[node name="Label16" type="Label" parent="Control2" unique_id=1126197766]
+layout_mode = 0
+offset_left = 223.75055
+offset_top = 164.35988
+offset_right = 242.75055
+offset_bottom = 187.35988
+text = "16"
+
+[node name="Label17" type="Label" parent="Control2" unique_id=344912083]
+layout_mode = 0
+offset_left = 267.93695
+offset_top = 163.75882
+offset_right = 286.93695
+offset_bottom = 186.75882
+text = "17"
+
+[node name="Label18" type="Label" parent="Control2" unique_id=740239465]
+layout_mode = 0
+offset_left = 303.11273
+offset_top = 145.52515
+offset_right = 322.11273
+offset_bottom = 168.52515
+text = "18"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=976393208 groups=["Camera"]]
+position = Vector2(514.1502, 385.2068)
+scale = Vector2(1.2046702, 1.2062864)
+script = ExtResource("21_ol4ol")
+
+[node name="RedThreadLine1" type="Sprite2D" parent="." unique_id=1016163308]
+light_mask = 0
+position = Vector2(501.43893, 317.65186)
+scale = Vector2(2.5657747, 2.7810042)
+texture = ExtResource("22_ni87p")
+
+[node name="RedThreadLine2" type="Sprite2D" parent="." unique_id=113700332]
+light_mask = 0
+position = Vector2(501.43893, 317.65186)
+scale = Vector2(2.5657747, 2.7810042)
+texture = ExtResource("23_j7ksw")
+
+[node name="RedThreadLine3" type="Sprite2D" parent="." unique_id=1756227618]
+light_mask = 0
+position = Vector2(501.43893, 317.65186)
+scale = Vector2(2.5657747, 2.7810042)
+texture = ExtResource("24_dtltw")
+
+[node name="RedThreadLine4" type="Sprite2D" parent="." unique_id=2111777072]
+light_mask = 0
+position = Vector2(501.43893, 317.65186)
+scale = Vector2(2.5657747, 2.7810042)
+texture = ExtResource("25_yi28t")
+
+[node name="Jump" type="AudioStreamPlayer" parent="." unique_id=443054319]
+stream = ExtResource("26_mte0i")
+
+[node name="exit" type="Area2D" parent="." unique_id=530600368]
+script = ExtResource("27_yi28t")
+target_scene = "uid://ghk46g2aim4o"
+target_spawn_name = "exit"
+
+[node name="Exit" type="Sprite2D" parent="exit" unique_id=2060882020]
+position = Vector2(924.99994, 99)
+scale = Vector2(0.675, 0.655)
+texture = ExtResource("27_dtltw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="exit" unique_id=240005551]
+position = Vector2(926, 98)
+shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="Jump_die" type="AudioStreamPlayer" parent="." unique_id=1142379424]
+stream = ExtResource("29_yi28t")
+
+[node name="JumpNangrum" parent="." unique_id=776228258 instance=ExtResource("30_mte0i")]
+visible = false
+position = Vector2(-71.00001, -9)
+scale = Vector2(1.1236712, 1.0551263)
+
+[node name="yay" type="AudioStreamPlayer" parent="." unique_id=803174947]
+stream = ExtResource("31_6ocqy")
+
+[node name="PlayEasy" parent="." unique_id=1213492285 instance=ExtResource("32_unyhi")]
+visible = false
+position = Vector2(-5, -21)
+
+[connection signal="pressed" from="Control/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Control/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Control/Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="Control/Button5" to="." method="_on_button_5_pressed"]
+[connection signal="pressed" from="Control/Button6" to="." method="_on_button_6_pressed"]
+[connection signal="pressed" from="Control/Button7" to="." method="_on_button_7_pressed"]
+[connection signal="pressed" from="Control/Button8" to="." method="_on_button_8_pressed"]
+[connection signal="pressed" from="Control/Button9" to="." method="_on_button_9_pressed"]
+[connection signal="pressed" from="Control/Button10" to="." method="_on_button_10_pressed"]
+[connection signal="pressed" from="Control/Button11" to="." method="_on_button_11_pressed"]
+[connection signal="pressed" from="Control/Button12" to="." method="_on_button_12_pressed"]
+[connection signal="pressed" from="Control/Button13" to="." method="_on_button_13_pressed"]
+[connection signal="pressed" from="Control/Button14" to="." method="_on_button_14_pressed"]
+[connection signal="pressed" from="Control/Button15" to="." method="_on_button_15_pressed"]
+[connection signal="pressed" from="Control/Button16" to="." method="_on_button_16_pressed"]
+[connection signal="pressed" from="Control/Button17" to="." method="_on_button_17_pressed"]
+[connection signal="pressed" from="Control/Button18" to="." method="_on_button_18_pressed"]
+[connection signal="mouse_entered" from="exit" to="exit" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="exit" to="exit" method="_on_mouse_exited"]

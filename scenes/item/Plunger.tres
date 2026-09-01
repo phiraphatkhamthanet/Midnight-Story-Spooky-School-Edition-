@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://byffniek4qhs3"]
+
+[ext_resource type="Texture2D" uid="uid://dxnblvjn7pkgu" path="res://assets/toilet_pomp.png" id="1_ge605"]
+[ext_resource type="Script" uid="uid://cbrridkofuohy" path="res://scripts/item_data.gd" id="2_56bhh"]
+
+[resource]
+script = ExtResource("2_56bhh")
+id = "plunger"
+item_name = "Plunger"
+icon = ExtResource("1_ge605")
+metadata/_custom_type_script = "uid://cbrridkofuohy"

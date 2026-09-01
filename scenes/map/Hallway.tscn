@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://beyrqhtasyvn1"]
+
+[ext_resource type="Texture2D" uid="uid://c818ffg46h8pc" path="res://assets/schoolhallway.png" id="1_mjy2l"]
+[ext_resource type="PackedScene" uid="uid://st0tonyvq0q7" path="res://scenes/player.tscn" id="2_imytv"]
+[ext_resource type="PackedScene" uid="uid://dlwl01dysvccq" path="res://scenes/map/exit_trigger.tscn" id="3_uty1q"]
+[ext_resource type="PackedScene" uid="uid://bc3tmocxalla1" path="res://scenes/ui/hud.tscn" id="4_ovjpm"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_uty1q"]
+vertices = PackedVector2Array(1014.27344, 511.6172, 249.39063, 757.0078, 2.6484375, 759.8672, 10.5, 635.2422, 1017.5078, 427.3672)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(1, 627, 1028, 415, 1024, 519, 251, 767, -8, 770)])
+
+[node name="Hallway" type="Node2D" unique_id=1615868736]
+
+[node name="Schoolhallway" type="Sprite2D" parent="." unique_id=543530406]
+texture_filter = 1
+position = Vector2(511.5, 381.99997)
+scale = Vector2(2.6025, 2.5733335)
+texture = ExtResource("1_mjy2l")
+metadata/_edit_lock_ = true
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=1621749933]
+navigation_polygon = SubResource("NavigationPolygon_uty1q")
+
+[node name="Player" parent="." unique_id=1354606420 instance=ExtResource("2_imytv")]
+position = Vector2(557, 627)
+scale = Vector2(3.2734497, 3.2734497)
+
+[node name="to_teacherR" parent="." unique_id=1843901475 instance=ExtResource("3_uty1q")]
+position = Vector2(205.99998, 389)
+rotation = -0.11022554
+scale = Vector2(2.1501124, 1.4678171)
+target_scene = "uid://gb74q2j47wl5"
+target_spawn_name = "from_hall"
+required_item_id = "key_teacher"
+
+[node name="to_restroom" parent="." unique_id=1005683635 instance=ExtResource("3_uty1q")]
+position = Vector2(591, 361)
+scale = Vector2(1.2668175, 0.9972254)
+target_scene = "uid://c7o74im0cjhef"
+target_spawn_name = "from_hall"
+
+[node name="to_class" parent="." unique_id=189732661 instance=ExtResource("3_uty1q")]
+position = Vector2(864, 329)
+scale = Vector2(1, 0.8)
+target_scene = "uid://dlt4njgjt6vch"
+target_spawn_name = "from_hall"
+
+[node name="to_map" parent="." unique_id=290450093 instance=ExtResource("3_uty1q")]
+position = Vector2(54, 746)
+rotation = -0.6874165
+scale = Vector2(1, 1.48)
+target_scene = "uid://be3prx3hy0ypp"
+target_spawn_name = "from_Hallway"
+
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=464858992]
+
+[node name="to_hall" type="Marker2D" parent="SpawnPoints" unique_id=1231404652]
+position = Vector2(554, 625)
+
+[node name="HUD" parent="." unique_id=1311837888 instance=ExtResource("4_ovjpm")]

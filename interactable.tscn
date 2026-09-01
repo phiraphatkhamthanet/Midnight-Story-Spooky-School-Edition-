@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://d3kksyckj4pq2"]
+
+[ext_resource type="Script" uid="uid://cnp4fherf0y16" path="res://scripts/interactable.gd" id="1_56v82"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
+
+[node name="interactable" type="Area2D" unique_id=53027259 groups=["player_interaction"]]
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("1_56v82")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1718780435]
+scale = Vector2(1.247417, 1.247417)
+shape = SubResource("RectangleShape2D_bhunq")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1544566587]
+offset_left = -13.0
+offset_top = -12.0
+offset_right = 12.0
+offset_bottom = 12.0
+
+[connection signal="mouse_entered" from="TextureRect" to="." method="_on_texture_rect_mouse_entered"]
+[connection signal="mouse_exited" from="TextureRect" to="." method="_on_texture_rect_mouse_exited"]

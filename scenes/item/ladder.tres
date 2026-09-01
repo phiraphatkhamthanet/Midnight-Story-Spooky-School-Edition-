@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bktwbiobjuuac"]
+
+[ext_resource type="Script" uid="uid://cbrridkofuohy" path="res://scripts/item_data.gd" id="1_eyjrs"]
+[ext_resource type="Texture2D" uid="uid://cthwmateuq287" path="res://assets/Useitem/toilet_ladder.png" id="1_vqc63"]
+
+[resource]
+script = ExtResource("1_eyjrs")
+id = "ladder"
+item_name = "ladder"
+icon = ExtResource("1_vqc63")
+metadata/_custom_type_script = "uid://cbrridkofuohy"

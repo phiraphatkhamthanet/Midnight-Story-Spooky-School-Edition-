@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://ghk46g2aim4o"]
+
+[ext_resource type="Texture2D" uid="uid://m2o2fvk1mafa" path="res://assets/music_room.png" id="1_jhodl"]
+[ext_resource type="PackedScene" uid="uid://st0tonyvq0q7" path="res://scenes/player.tscn" id="2_drnjh"]
+[ext_resource type="PackedScene" uid="uid://dlwl01dysvccq" path="res://scenes/map/exit_trigger.tscn" id="3_drnjh"]
+[ext_resource type="PackedScene" uid="uid://bc3tmocxalla1" path="res://scenes/ui/hud.tscn" id="4_1ucht"]
+[ext_resource type="PackedScene" uid="uid://dlcg4pe1by2de" path="res://scenes/item_pickup.tscn" id="5_vidbn"]
+[ext_resource type="Resource" uid="uid://7rhdhnu2mr6f" path="res://scenes/item/mairanad.tres" id="6_gpgew"]
+[ext_resource type="Script" uid="uid://cjlnsjwjqd2sn" path="res://scenes/map/ranad.gd" id="7_gpgew"]
+[ext_resource type="AudioStream" uid="uid://chof3ytotbhm7" path="res://assets/freesound_community-jump-scare-sound-2-82831.mp3" id="8_rbkkk"]
+[ext_resource type="PackedScene" uid="uid://boysdcfxu2fd2" path="res://Dialog/HorrorDialogue.tscn" id="9_j4web"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_1ucht"]
+vertices = PackedVector2Array(487, 755.9922, 254.22656, 755, 254.24219, 755, 663.75, 423.35156, 891.9922, 385.90625, 908.60156, 407.5703, 849.78125, 554.6094, 642.3828, 551.53906, 215.8125, 373.75, 374.78125, 414.6328, 316.64844, 425.71875, 61.992188, 750.3125, 108.34375, 579.6094, 253.14063, 564.8281, 1012.2031, 669.3203, 1015.59375, 754.03125, 398.67188, 536.5078, 323.4297, 541.03125)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2), PackedInt32Array(3, 4, 5, 6, 7), PackedInt32Array(8, 4, 3, 9), PackedInt32Array(10, 8, 9), PackedInt32Array(2, 11, 12, 13), PackedInt32Array(6, 14, 15, 0, 7), PackedInt32Array(16, 7, 0, 2, 13, 17), PackedInt32Array(9, 16, 17, 10)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(49, 760, 112, 528, 174, 363, 897, 376, 920, 406, 862, 551, 1022, 664, 1026, 764, 487, 766, 254, 765), PackedVector2Array(407, 527, 634, 541, 652, 433, 387, 425), PackedVector2Array(148, 451, 104, 570, 251, 555, 313, 534, 307, 432, 177, 365)])
+
+[node name="MusicRoom" type="Node2D" unique_id=1840016990]
+
+[node name="MusicRoom" type="Sprite2D" parent="." unique_id=79644843]
+texture_filter = 1
+position = Vector2(511.33334, 383.00003)
+scale = Vector2(2.6714787, 2.649747)
+texture = ExtResource("1_jhodl")
+metadata/_edit_lock_ = true
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=79912504]
+navigation_polygon = SubResource("NavigationPolygon_1ucht")
+
+[node name="Player" parent="." unique_id=1354606420 instance=ExtResource("2_drnjh")]
+position = Vector2(510.00012, 669)
+scale = Vector2(3.1489744, 2.8980696)
+
+[node name="ExitTrigger" parent="." unique_id=1843901475 instance=ExtResource("3_drnjh")]
+position = Vector2(503, 748)
+scale = Vector2(8.040003, 0.28000242)
+target_scene = "uid://doxdfbi7pt8gd"
+target_spawn_name = "from_music"
+
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=1507746323]
+
+[node name="from_gym" type="Marker2D" parent="SpawnPoints" unique_id=1198849297]
+position = Vector2(502, 663)
+
+[node name="HUD" parent="." unique_id=1311837888 instance=ExtResource("4_1ucht")]
+
+[node name="ItemPickup" parent="." unique_id=395044644 instance=ExtResource("5_vidbn")]
+position = Vector2(235, 438)
+scale = Vector2(2.0545988, 1.8269638)
+item_data = ExtResource("6_gpgew")
+required_item_id = "tape"
+required_speaker = "Me"
+required_dialogue_text = "It use to play some thai instrument."
+normal_speaker = "Me"
+normal_dialogue_text = "It's Broken i need something to fix it."
+
+[node name="Gotoplayranad" parent="." unique_id=834214828 instance=ExtResource("3_drnjh")]
+position = Vector2(523, 480)
+scale = Vector2(1.8988423, 0.54132944)
+script = ExtResource("7_gpgew")
+required_item_id_2 = "redline"
+target_scene = "uid://cdau1fq6o0p1x"
+target_spawn_name = "from_music"
+required_item_id = "mairanad"
+
+[node name="jump" type="AudioStreamPlayer" parent="." unique_id=1230657705]
+stream = ExtResource("8_rbkkk")
+
+[node name="HorrorDialogueUI" parent="." unique_id=577547350 instance=ExtResource("9_j4web")]

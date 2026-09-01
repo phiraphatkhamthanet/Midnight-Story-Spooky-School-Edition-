@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dlwl01dysvccq"]
+
+[ext_resource type="Script" uid="uid://085t711mhhmu" path="res://scripts/exit_trigger.gd" id="1_g3gcx"]
+[ext_resource type="AudioStream" uid="uid://dfc4kbafk8k56" path="res://assets/dragon-studio-door-slam-478362.mp3" id="2_uwv35"]
+[ext_resource type="AudioStream" uid="uid://bigqwmmnplf3o" path="res://assets/tanweraman-old-door-sound-night-time-505140.mp3" id="3_0v3ho"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
+size = Vector2(133, 187)
+
+[node name="ExitTrigger" type="Area2D" unique_id=1843901475]
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("1_g3gcx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=62272916]
+position = Vector2(-1, -2)
+shape = SubResource("RectangleShape2D_bhunq")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=541385254]
+offset_left = -68.0
+offset_top = -97.0
+offset_right = 66.0
+offset_bottom = 93.0
+pivot_offset = Vector2(69, 97)
+
+[node name="close" type="AudioStreamPlayer" parent="." unique_id=2070361622]
+stream = ExtResource("2_uwv35")
+
+[node name="open" type="AudioStreamPlayer" parent="." unique_id=173984189]
+stream = ExtResource("3_0v3ho")
+
+[connection signal="mouse_entered" from="TextureRect" to="." method="_on_texture_rect_mouse_entered"]
+[connection signal="mouse_exited" from="TextureRect" to="." method="_on_texture_rect_mouse_exited"]

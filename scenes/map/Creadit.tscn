@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://bckb7j2ld0uji"]
+
+[ext_resource type="Texture2D" uid="uid://dkfw0g5eufrdm" path="res://assets/Useitem/classroom_back.png" id="1_b2ht8"]
+[ext_resource type="Script" uid="uid://b3y0ahefbiev2" path="res://scenes/map/picture_area.gd" id="2_t5xxi"]
+[ext_resource type="Texture2D" uid="uid://bwmh26qbxrgy5" path="res://assets/Useitem/785758652_2657363604728854_2129552366849399047_n.jpg" id="3_7musm"]
+[ext_resource type="Script" uid="uid://u80tjh0cqbot" path="res://scenes/map/exit_button_area_creadit.gd" id="4_01vnt"]
+[ext_resource type="Texture2D" uid="uid://dh04hfrblkkeb" path="res://assets/Useitem/261420-200.png" id="5_1xk6u"]
+[ext_resource type="Script" uid="uid://8qe7mn20sv2k" path="res://scenes/map/exit_button_area_outcredit.gd" id="6_lir1r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(282, 157)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(76.61302, 210.2279)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 29.017237
+
+[node name="Creadit" type="Node2D" unique_id=344277727]
+
+[node name="ClassroomBack" type="Sprite2D" parent="." unique_id=1331804483]
+position = Vector2(523.3333, 385)
+scale = Vector2(2.6266665, 2.6266668)
+texture = ExtResource("1_b2ht8")
+metadata/_edit_lock_ = true
+
+[node name="Label2" type="Label" parent="." unique_id=1176052200]
+offset_left = 613.0
+offset_top = 265.0
+offset_right = 793.0
+offset_bottom = 312.0
+theme_override_font_sizes/font_size = 27
+text = "<-- Click si ka"
+
+[node name="Label3" type="Label" parent="." unique_id=314854739]
+offset_left = 230.0
+offset_top = 157.0
+offset_right = 668.0
+offset_bottom = 204.0
+theme_override_font_sizes/font_size = 33
+text = "Paper Moon Group Co."
+
+[node name="Picture_area" type="Area2D" parent="." unique_id=1912038686]
+script = ExtResource("2_t5xxi")
+
+[node name="picture" type="Sprite2D" parent="Picture_area" unique_id=1357106546]
+position = Vector2(434.25, 294.125)
+scale = Vector2(0.27656248, 0.3135104)
+texture = ExtResource("3_7musm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Picture_area" unique_id=1697079660]
+position = Vector2(437, 294.5)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="full pic" type="Sprite2D" parent="." unique_id=1824884346]
+visible = false
+position = Vector2(510, 378.5)
+texture = ExtResource("3_7musm")
+
+[node name="Exit_button_area2" type="Area2D" parent="." unique_id=34217103]
+position = Vector2(77.00001, 226.00002)
+scale = Vector2(1.6880609, 1.6880609)
+script = ExtResource("6_lir1r")
+target_scene = "uid://bbet1g3sc6oiq"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Exit_button_area2" unique_id=832868685]
+position = Vector2(-3.2581825, 73.75325)
+scale = Vector2(1.2139727, 1.1468744)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="Exit_button_area" type="Area2D" parent="." unique_id=60191104]
+visible = false
+position = Vector2(77, 204.5)
+script = ExtResource("4_01vnt")
+
+[node name="Exit_pic" type="Sprite2D" parent="Exit_button_area" unique_id=938591827]
+position = Vector2(0, -3.9999847)
+scale = Vector2(0.37, 0.37)
+texture = ExtResource("5_1xk6u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Exit_button_area" unique_id=2058094697]
+position = Vector2(1.0000076, -5)
+scale = Vector2(1.2139729, 1.1468745)
+shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="Label" type="Control" parent="." unique_id=1333488247]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label1" type="Label" parent="Label" unique_id=1295781755]
+layout_mode = 0
+offset_left = 744.0
+offset_top = 188.0
+offset_right = 987.0
+offset_bottom = 237.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+text = "Thanyaphat Thungtakoon
+                                   683380296-8"
+
+[node name="Label2" type="Label" parent="Label" unique_id=1274212938]
+layout_mode = 0
+offset_left = 413.0
+offset_top = 183.0
+offset_right = 656.0
+offset_bottom = 232.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+text = "Thannatorn Punchai
+                                   683380082-7"
+
+[node name="Label3" type="Label" parent="Label" unique_id=1389892471]
+layout_mode = 0
+offset_left = 231.0
+offset_top = 490.0
+offset_right = 474.0
+offset_bottom = 539.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+text = "Siwakorn Sangpara
+                                   683380099-0"
+
+[node name="Label4" type="Label" parent="Label" unique_id=590743876]
+layout_mode = 0
+offset_left = 121.0
+offset_top = 195.0
+offset_right = 364.0
+offset_bottom = 244.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 10
+text = "Phiraphat Khamthanet
+                                   683380087-7"
+
+[connection signal="mouse_entered" from="Picture_area" to="Picture_area" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Picture_area" to="Picture_area" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Exit_button_area2" to="Exit_button_area2" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Exit_button_area2" to="Exit_button_area2" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Exit_button_area" to="Exit_button_area" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Exit_button_area" to="Exit_button_area" method="_on_mouse_exited"]
